@@ -114,6 +114,9 @@ If `python3 scripts/crosspost.py doctor` shows platforms not ready, follow
   "Royalty-free" library music is often claimed by rights agents (e.g. HAAWK), so use music
   the user owns or `scripts/make_backing_track.py` (synthesized from scratch, nothing to
   match). Preview first: Actions -> "Sound swap preview" (or `crosspost.py swap-preview --ids`).
+- **YouTube weekly compilation**: `scripts/compile.py` stitches the previous Sunday-to-Saturday week of
+  Kings episodes into one 16:9 regular video with chapters (long-form watch hours count toward YPP;
+  Shorts don't). The workflow tries it every run; it uploads once per week (state.json `compilations`).
 - **Snapchat**: posting API is allowlist-only (Public Profile API, via a Snap account
   manager / profile-api-dev-support@snapchat.com). Until approved, `scripts/snapchat_pack.py`
   builds a weekly folder (Kings episodes + ≤160-char Spotlight captions + suggested times)
