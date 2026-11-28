@@ -126,6 +126,12 @@ jobs:
             echo "$p=$go" >> "$GITHUB_OUTPUT"
           done
 
+      - name: Weekly full-length YouTube compilation
+        # Last Sunday-to-Saturday week as one regular video (watch hours count; Shorts don't).
+        # Skips if that week is already uploaded or YouTube is at its daily limit.
+        continue-on-error: true
+        run: python3 "$SKILL/scripts/compile.py" --publish | tee compile.json
+
       - name: YouTube
         if: steps.plan.outputs.youtube == 'true'
         run: python3 "$SKILL/scripts/crosspost.py" run --platforms youtube --limit 6 --publish --cleanup | tee youtube.json
@@ -156,7 +162,7 @@ jobs:
         run: |
           {
             echo "### Cross-post run"
-            for f in verify cooldown backlog youtube tiktok; do
+            for f in verify cooldown backlog compile youtube tiktok; do
               if [ -s "$f.json" ]; then echo "**$f**"; echo '```json'; cat "$f.json"; echo '```'; fi
             done
           } >> "$GITHUB_STEP_SUMMARY"
