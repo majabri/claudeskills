@@ -64,7 +64,9 @@ def start(platform: str) -> dict:
     if platform == "youtube":
         url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
             "client_id": env("YT_CLIENT_ID", required=True), "redirect_uri": redirect,
-            "response_type": "code", "scope": "https://www.googleapis.com/auth/youtube.upload",
+            "response_type": "code",
+            # upload + edit (titles of videos already posted, compilations); same Google app
+            "scope": "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl",
             "access_type": "offline", "prompt": "consent", "state": state,
             "code_challenge": challenge, "code_challenge_method": "S256"})
     elif platform == "tiktok":
