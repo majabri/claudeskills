@@ -7,6 +7,7 @@ from pathlib import Path
 from common import PlatformError, env, get_token, log, probe_video, truncate
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+EDIT_SCOPE = "https://www.googleapis.com/auth/youtube.force-ssl"
 
 
 def _service():
@@ -22,7 +23,7 @@ def _service():
         client_id=env("YT_CLIENT_ID", required=True),
         client_secret=env("YT_CLIENT_SECRET", required=True),
         token_uri="https://oauth2.googleapis.com/token",
-        scopes=SCOPES,
+        scopes=None,  # use whatever the saved sign-in allows (upload, or upload + edit)
     )
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
@@ -94,3 +95,23 @@ def upload(video: Path, caption: str, override: dict | None = None) -> dict:
     vid = resp["id"]
     return {"id": vid, "url": f"https://youtu.be/{vid}",
             "privacy": resp.get("status", {}).get("privacyStatus")}
+
+
+def set_title(video_id: str, title: str) -> dict:
+    """Rename an uploaded video (needs the sign-in that includes youtube.force-ssl)."""
+    from googleapiclient.errors import HttpError
+
+    svc = _service()
+    try:
+        items = svc.videos().list(part="snippet", id=video_id).execute().get("items", [])
+        if not items:
+            raise PlatformError(f"video {video_id} not found on this channel")
+        snip = items[0]["snippet"]
+        body = {"id": video_id, "snippet": {"title": truncate(title.replace("<", "").replace(">", ""), 100),
+                                             "description": snip.get("description", ""),
+                                             "categoryId": snip.get("categoryId", "22"),
+                                             "tags": snip.get("tags", [])}}
+        svc.videos().update(part="snippet", body=body).execute()
+    except HttpError as e:
+        raise PlatformError(f"YouTube rename failed: {e}") from e
+    return {"id": video_id, "title": body["snippet"]["title"]}
