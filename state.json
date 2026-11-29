@@ -1803,6 +1803,78 @@
           "at": "2026-11-28T04:33:30+00:00"
         }
       }
+    },
+    "18078871709737987": {
+      "permalink": "https://www.instagram.com/reel/DfICRYxpH67/",
+      "timestamp": "2026-10-30T16:41:57+0000",
+      "posts": {
+        "youtube": {
+          "id": "fbttXq1qDm8",
+          "url": "https://youtu.be/fbttXq1qDm8",
+          "privacy": "public",
+          "at": "2026-11-29T06:45:53+00:00"
+        }
+      }
+    },
+    "18108788671958618": {
+      "permalink": "https://www.instagram.com/reel/DfIrkKSzhOR/",
+      "timestamp": "2026-10-30T22:42:52+0000",
+      "posts": {
+        "youtube": {
+          "id": "ko3VlOQLKsk",
+          "url": "https://youtu.be/ko3VlOQLKsk",
+          "privacy": "public",
+          "at": "2026-11-29T06:45:55+00:00"
+        }
+      }
+    },
+    "18160900666504551": {
+      "permalink": "https://www.instagram.com/reel/DfKEnD9vgye/",
+      "timestamp": "2026-10-31T11:40:57+0000",
+      "posts": {
+        "youtube": {
+          "id": "TCp9q_3E07g",
+          "url": "https://youtu.be/TCp9q_3E07g",
+          "privacy": "public",
+          "at": "2026-11-29T06:45:58+00:00"
+        }
+      }
+    },
+    "17881232145554697": {
+      "permalink": "https://www.instagram.com/reel/DfKnWFpTnhG/",
+      "timestamp": "2026-10-31T16:44:33+0000",
+      "posts": {
+        "youtube": {
+          "id": "4d9viNExYFY",
+          "url": "https://youtu.be/4d9viNExYFY",
+          "privacy": "public",
+          "at": "2026-11-29T06:46:00+00:00"
+        }
+      }
+    },
+    "18018691211956770": {
+      "permalink": "https://www.instagram.com/reel/DfLQbcFz0Dc/",
+      "timestamp": "2026-10-31T22:43:21+0000",
+      "posts": {
+        "youtube": {
+          "id": "umEICCb1puU",
+          "url": "https://youtu.be/umEICCb1puU",
+          "privacy": "public",
+          "at": "2026-11-29T06:46:02+00:00"
+        }
+      }
+    },
+    "18002436957000946": {
+      "permalink": "https://www.instagram.com/reel/DfMwCJEzKju/",
+      "timestamp": "2026-11-01T12:38:54+0000",
+      "posts": {
+        "youtube": {
+          "id": "deAcV5qx_8E",
+          "url": "https://youtu.be/deAcV5qx_8E",
+          "privacy": "public",
+          "at": "2026-11-29T06:46:05+00:00"
+        }
+      }
     }
   },
   "backfill_since": "2026-11-17T02:18:49+00:00",
@@ -1811,10 +1883,16 @@
       "at": "2026-11-27T22:33:21+00:00",
       "reason": "PAUSED: TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.",
       "paused": true
-    },
-    "youtube": {
-      "at": "2026-11-28T17:40:09+00:00",
-      "reason": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
+    }
+  },
+  "compilations": {
+    "2026-11-22..2026-11-29": {
+      "id": "tFacahBiJMs",
+      "url": "https://youtu.be/tFacahBiJMs",
+      "privacy": "public",
+      "at": "2026-11-29T06:45:51+00:00",
+      "episodes": 11,
+      "minutes": 9.4
     }
   }
 }
