@@ -2109,6 +2109,75 @@
           "at": "2026-12-01T10:39:42+00:00"
         }
       }
+    },
+    "17927391669202836": {
+      "permalink": "https://www.instagram.com/reel/DfZn3YLzOUH/",
+      "timestamp": "2026-11-06T12:37:34+0000",
+      "posts": {
+        "youtube": {
+          "id": "sjYAL3Z8HAM",
+          "url": "https://youtu.be/sjYAL3Z8HAM",
+          "privacy": "public",
+          "at": "2026-12-01T11:37:16+00:00"
+        }
+      }
+    },
+    "18170409280483188": {
+      "permalink": "https://www.instagram.com/reel/DfaYiBZhu-R/",
+      "timestamp": "2026-11-06T19:42:54+0000",
+      "posts": {
+        "youtube": {
+          "id": "sd8EHjgLxHE",
+          "url": "https://youtu.be/sd8EHjgLxHE",
+          "privacy": "public",
+          "at": "2026-12-01T11:37:19+00:00"
+        }
+      }
+    },
+    "18117253202018279": {
+      "permalink": "https://www.instagram.com/reel/Dfa6jNWPUsx/",
+      "timestamp": "2026-11-07T00:40:06+0000",
+      "posts": {
+        "youtube": {
+          "id": "t4gH6BzkICU",
+          "url": "https://youtu.be/t4gH6BzkICU",
+          "privacy": "public",
+          "at": "2026-12-01T11:37:22+00:00"
+        }
+      }
+    },
+    "18115509710157642": {
+      "permalink": "https://www.instagram.com/reel/DfcMYutvyJB/",
+      "timestamp": "2026-11-07T12:35:16+0000",
+      "posts": {
+        "youtube": {
+          "id": "fKxVP6H1sYw",
+          "url": "https://youtu.be/fKxVP6H1sYw",
+          "privacy": "public",
+          "at": "2026-12-01T11:37:24+00:00"
+        }
+      }
+    },
+    "18428908879146363": {
+      "permalink": "https://www.instagram.com/reel/Dfc9DdeMnHr/",
+      "timestamp": "2026-11-07T19:40:25+0000",
+      "posts": {
+        "youtube": {
+          "id": "KLoG7O9PRH8",
+          "url": "https://youtu.be/KLoG7O9PRH8",
+          "privacy": "public",
+          "at": "2026-12-01T11:37:28+00:00"
+        }
+      }
+    },
+    "18066744935537738": {
+      "permalink": "https://www.instagram.com/reel/Dfdfrg0TZk3/",
+      "timestamp": "2026-11-08T00:43:03+0000",
+      "posts": {},
+      "skipped": {
+        "reason": "no_download_link",
+        "at": "2026-12-01T11:37:28+00:00"
+      }
     }
   },
   "backfill_since": "2026-11-17T02:18:49+00:00",
