@@ -1,7 +1,7 @@
 {
  "source": "Everything Claude Code (MIT, (c) Affaan Mustafa)",
  "repo": "affaan-m/everything-claude-code",
- "commit": "d2ef2680594f9a17526a6e1a2e18b3d242c5d17b",
+ "commit": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
  "entries": [
   {
    "id": "skill:accessibility",
@@ -336,11 +336,12 @@
    "id": "skill:benchmark-optimization-loop",
    "name": "benchmark-optimization-loop",
    "kind": "skill",
-   "description": "Convert 'make it faster' requests into a bounded measured optimization loop \u2014 baseline first, generate one-hypothesis variants, benchmark each against a correctness gate, and promote the fastest safe variant with reproducible commands. Use when asked to speed something up, try many variants, run recursive optimization, benchmark latency/throughput/cost, or pick the best implementation by repeated measured tests.",
+   "description": "Turn a user's improvement goal into a bounded benchmark-guided loop: define success and hard constraints, establish a baseline, test one-hypothesis variants, and promote the best measured admissible result with reproducible commands. Use for repeated measured improvements to correctness, quality, task completion, reliability, speed, or cost, including recursive optimization and implementation comparisons.",
    "path": "skills/benchmark-optimization-loop/SKILL.md",
    "base": "skills/benchmark-optimization-loop",
    "files": [
-    "skills/benchmark-optimization-loop/SKILL.md"
+    "skills/benchmark-optimization-loop/SKILL.md",
+    "skills/benchmark-optimization-loop/references/sources.md"
    ]
   },
   {
@@ -358,7 +359,7 @@
    "id": "skill:blender-motion-state-inspection",
    "name": "blender-motion-state-inspection",
    "kind": "skill",
-   "description": "Use this skill when inspecting Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.",
+   "description": "Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough.",
    "path": "skills/blender-motion-state-inspection/SKILL.md",
    "base": "skills/blender-motion-state-inspection",
    "files": [
@@ -444,7 +445,7 @@
    "id": "skill:canary-watch",
    "name": "canary-watch",
    "kind": "skill",
-   "description": "Use this skill to monitor and verify a deployed URL after releases \u2014 checks HTTP endpoints, SSE streams, static assets, console errors, and performance regressions after deploys, merges, or dependency upgrades. Smoke / canary / post-deploy verification.",
+   "description": "Monitors and verifies deployed URLs after releases by checking HTTP endpoints, SSE streams, static assets, console errors, and performance regressions after deploys, merges, or dependency upgrades. Smoke, canary, and post-deploy verification.",
    "path": "skills/canary-watch/SKILL.md",
    "base": "skills/canary-watch",
    "files": [
@@ -502,17 +503,6 @@
     "skills/ck/commands/save.mjs",
     "skills/ck/commands/shared.mjs",
     "skills/ck/hooks/session-start.mjs"
-   ]
-  },
-  {
-   "id": "skill:claude-devfleet",
-   "name": "claude-devfleet",
-   "kind": "skill",
-   "description": "Orchestrate multi-agent coding tasks via Claude DevFleet \u2014 plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their reports.",
-   "path": "skills/claude-devfleet/SKILL.md",
-   "base": "skills/claude-devfleet",
-   "files": [
-    "skills/claude-devfleet/SKILL.md"
    ]
   },
   {
@@ -623,6 +613,17 @@
    "base": "skills/config-gc",
    "files": [
     "skills/config-gc/SKILL.md"
+   ]
+  },
+  {
+   "id": "skill:config-health",
+   "name": "config-health",
+   "kind": "skill",
+   "description": "Runtime configuration integrity monitoring for Claude Code. Detects config drift, rule staleness, and hook wiring gaps at startup, with an optional per-tool mode. Complements delivery-gate with startup soft monitoring.",
+   "path": "skills/config-health/SKILL.md",
+   "base": "skills/config-health",
+   "files": [
+    "skills/config-health/SKILL.md"
    ]
   },
   {
@@ -939,7 +940,9 @@
    "path": "skills/database-migrations/SKILL.md",
    "base": "skills/database-migrations",
    "files": [
-    "skills/database-migrations/SKILL.md"
+    "skills/database-migrations/SKILL.md",
+    "skills/database-migrations/examples/postgres-add-column.sql",
+    "skills/database-migrations/examples/postgres-column-rename.sql"
    ],
    "merged_into": "engineering/skills/software-l3-architect/references/database-migrations.md"
   },
@@ -1022,6 +1025,17 @@
    ]
   },
   {
+   "id": "skill:devfleet",
+   "name": "devfleet",
+   "kind": "skill",
+   "description": "Orchestrate multi-agent coding tasks via Claude DevFleet \u2014 plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their reports.",
+   "path": "skills/devfleet/SKILL.md",
+   "base": "skills/devfleet",
+   "files": [
+    "skills/devfleet/SKILL.md"
+   ]
+  },
+  {
    "id": "skill:django-celery",
    "name": "django-celery",
    "kind": "skill",
@@ -1029,7 +1043,8 @@
    "path": "skills/django-celery/SKILL.md",
    "base": "skills/django-celery",
    "files": [
-    "skills/django-celery/SKILL.md"
+    "skills/django-celery/SKILL.md",
+    "skills/django-celery/references/reliability.md"
    ]
   },
   {
@@ -1157,6 +1172,36 @@
     "skills/e2e-testing/SKILL.md"
    ],
    "merged_into": "engineering/skills/ui-tester/references/playwright-e2e.md"
+  },
+  {
+   "id": "skill:ecc-contribution-review",
+   "name": "ecc-contribution-review",
+   "kind": "skill",
+   "description": "Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit observations into a local proposal. Use when preparing a skill contribution for review.",
+   "path": "skills/ecc-contribution-review/SKILL.md",
+   "base": "skills/ecc-contribution-review",
+   "files": [
+    "skills/ecc-contribution-review/SKILL.md",
+    "skills/ecc-contribution-review/agents/openai.yaml",
+    "skills/ecc-contribution-review/docs/DESIGN.md",
+    "skills/ecc-contribution-review/docs/SECURITY-EVIDENCE.md",
+    "skills/ecc-contribution-review/docs/WORKFLOW.md",
+    "skills/ecc-contribution-review/references/contribution-review-contract.md",
+    "skills/ecc-contribution-review/scripts/compile_contribution_review.py",
+    "skills/ecc-contribution-review/scripts/contribution_review_validation.py",
+    "skills/ecc-contribution-review/templates/contribution-review-observation.json",
+    "skills/ecc-contribution-review/tests/fixtures/synthetic-contribution-review-observation.json",
+    "skills/ecc-contribution-review/tests/fixtures/unsafe-contribution-review-observation.json",
+    "skills/ecc-contribution-review/tests/record_security_evidence.py",
+    "skills/ecc-contribution-review/tests/security-evidence/bandit.json",
+    "skills/ecc-contribution-review/tests/security-evidence/source-sha256.json",
+    "skills/ecc-contribution-review/tests/test_compile_contribution_review.py",
+    "skills/ecc-contribution-review/tests/test_packet_review_fixes.py",
+    "skills/ecc-contribution-review/tests/test_review_regressions.py",
+    "skills/ecc-contribution-review/tests/test_security_evidence.py",
+    "skills/ecc-contribution-review/tests/test_security_regression.py",
+    "skills/ecc-contribution-review/tests/test_validation_findings.py"
+   ]
   },
   {
    "id": "skill:ecc-guide",
@@ -1462,6 +1507,28 @@
    "files": [
     "skills/github-ops/SKILL.md",
     "skills/github-ops/references/ecc-release-checklist.md"
+   ]
+  },
+  {
+   "id": "skill:godot-patterns",
+   "name": "godot-patterns",
+   "kind": "skill",
+   "description": "Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and lifecycle safety. Use when writing or reviewing GDScript, designing scenes, or deciding where game state should live.",
+   "path": "skills/godot-patterns/SKILL.md",
+   "base": "skills/godot-patterns",
+   "files": [
+    "skills/godot-patterns/SKILL.md"
+   ]
+  },
+  {
+   "id": "skill:godot-testing",
+   "name": "godot-testing",
+   "kind": "skill",
+   "description": "Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions, and CI commands. Use when adding tests to a Godot project, setting up CI, or proving a change did not break the game.",
+   "path": "skills/godot-testing/SKILL.md",
+   "base": "skills/godot-testing",
+   "files": [
+    "skills/godot-testing/SKILL.md"
    ]
   },
   {
@@ -1814,7 +1881,7 @@
    "id": "skill:jira-integration",
    "name": "jira-integration",
    "kind": "skill",
-   "description": "Use this skill when retrieving Jira tickets, analyzing requirements, updating ticket status, adding comments, or transitioning issues. Provides Jira API patterns via MCP or direct REST calls.",
+   "description": "Retrieves Jira tickets, analyzes requirements, updates ticket status, adds comments, or transitions issues via MCP or direct REST API patterns.",
    "path": "skills/jira-integration/SKILL.md",
    "base": "skills/jira-integration",
    "files": [
@@ -1902,7 +1969,7 @@
    "id": "skill:kubernetes-patterns",
    "name": "kubernetes-patterns",
    "kind": "skill",
-   "description": "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments. Use when writing or reviewing Kubernetes manifests, or debugging probes, RBAC, autoscaling, or resource limits.",
+   "description": "Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for production-grade deployments. Use when writing or reviewing Kubernetes manifests, or debugging probes, RBAC, autoscaling, resource limits, or pods that keep getting evicted.",
    "path": "skills/kubernetes-patterns/SKILL.md",
    "base": "skills/kubernetes-patterns",
    "files": [
@@ -1988,6 +2055,17 @@
     "skills/lead-intelligence/agents/mutual-mapper.md",
     "skills/lead-intelligence/agents/outreach-drafter.md",
     "skills/lead-intelligence/agents/signal-scorer.md"
+   ]
+  },
+  {
+   "id": "skill:leanrea",
+   "name": "leanrea",
+   "kind": "skill",
+   "description": "Reverse engineers shipped software with bounded local CLI inspection. Covers PE headers, Electron archives, custom binary formats, SQLite databases, and JavaScript bundles while separating observed evidence from inference.",
+   "path": "skills/leanrea/SKILL.md",
+   "base": "skills/leanrea",
+   "files": [
+    "skills/leanrea/SKILL.md"
    ]
   },
   {
@@ -2570,6 +2648,17 @@
    ]
   },
   {
+   "id": "skill:platform-factory",
+   "name": "platform-factory",
+   "kind": "skill",
+   "description": "Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled executable with the Platform Factory (pf) CLI, and keep its freeze lock in sync with a companion Claude Code hook. Use when a project contains .platform-factory/, when the user runs or asks about pf/platform-factory (detect, plan, freeze, build, verify, run, launch), or wants reproducible OCI builds without a Docker daemon.",
+   "path": "skills/platform-factory/SKILL.md",
+   "base": "skills/platform-factory",
+   "files": [
+    "skills/platform-factory/SKILL.md"
+   ]
+  },
+  {
    "id": "skill:postgres-patterns",
    "name": "postgres-patterns",
    "kind": "skill",
@@ -2792,6 +2881,17 @@
    ]
   },
   {
+   "id": "skill:rails-security",
+   "name": "rails-security",
+   "kind": "skill",
+   "description": "Ruby on Rails security practices for Rails 7.1+ and 8.x apps. Covers production configuration, authentication, authorization, strong parameters, SQL injection, XSS and output escaping, CSRF, file uploads, API security, credentials, untrusted boundaries, and dependency scanning. Use when reviewing or writing Rails authentication, authorization, input handling, uploads, or deployment configuration.",
+   "path": "skills/rails-security/SKILL.md",
+   "base": "skills/rails-security",
+   "files": [
+    "skills/rails-security/SKILL.md"
+   ]
+  },
+  {
    "id": "skill:ralphinho-rfc-pipeline",
    "name": "ralphinho-rfc-pipeline",
    "kind": "skill",
@@ -2967,6 +3067,17 @@
    ]
   },
   {
+   "id": "skill:roundhouse-x402",
+   "name": "roundhouse-x402",
+   "kind": "skill",
+   "description": "Discover x402-paid services and ERC-8004 agent identity via Roundhouse (open catalog, paid SQL, MCP server, rh-x402 CLI), and optionally settle through Roundhouse's Base mainnet facilitator. Use when searching the x402 bazaar/index, vetting a payee or wallet, querying settlement or agent data, configuring Roundhouse MCP, or pointing a paywall at a hosted facilitator on Base.",
+   "path": "skills/roundhouse-x402/SKILL.md",
+   "base": "skills/roundhouse-x402",
+   "files": [
+    "skills/roundhouse-x402/SKILL.md"
+   ]
+  },
+  {
    "id": "skill:rules-distill",
    "name": "rules-distill",
    "kind": "skill",
@@ -3021,6 +3132,17 @@
    "base": "skills/santa-method",
    "files": [
     "skills/santa-method/SKILL.md"
+   ]
+  },
+  {
+   "id": "skill:scientific-db-openalex-database",
+   "name": "scientific-db-openalex-database",
+   "kind": "skill",
+   "description": "OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible search logs. Use when a task needs scholarly works from every field (not only biomedicine), or needs to resolve a DOI, PMID or OpenAlex ID to full metadata.",
+   "path": "skills/scientific-db-openalex-database/SKILL.md",
+   "base": "skills/scientific-db-openalex-database",
+   "files": [
+    "skills/scientific-db-openalex-database/SKILL.md"
    ]
   },
   {
@@ -3104,7 +3226,7 @@
    "id": "skill:security-review",
    "name": "security-review",
    "kind": "skill",
-   "description": "Use this skill when adding authentication, handling user input, working with secrets, creating API endpoints, or implementing payment/sensitive features. Provides comprehensive security checklist and patterns.",
+   "description": "Security review checklist and patterns for adding authentication, handling user input, managing secrets, creating API endpoints, or implementing payment and sensitive features.",
    "path": "skills/security-review/SKILL.md",
    "base": "skills/security-review",
    "files": [
@@ -3136,6 +3258,17 @@
    ]
   },
   {
+   "id": "skill:short-video-distribution",
+   "name": "short-video-distribution",
+   "kind": "skill",
+   "description": "Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles, handles privacy and disclosure choices, gets explicit approval, then publishes through whichever path the user has (a connected publishing MCP server, the platform APIs, or a manual upload sheet) and returns the live links. Use after a video is rendered or edited and the user wants it posted as a Short, Reel, or TikTok.",
+   "path": "skills/short-video-distribution/SKILL.md",
+   "base": "skills/short-video-distribution",
+   "files": [
+    "skills/short-video-distribution/SKILL.md"
+   ]
+  },
+  {
    "id": "skill:skill-comply",
    "name": "skill-comply",
    "kind": "skill",
@@ -3162,6 +3295,7 @@
     "skills/skill-comply/scripts/spec_generator.py",
     "skills/skill-comply/scripts/utils.py",
     "skills/skill-comply/tests/test_classifier.py",
+    "skills/skill-comply/tests/test_fixture_boundaries.py",
     "skills/skill-comply/tests/test_grader.py",
     "skills/skill-comply/tests/test_parser.py",
     "skills/skill-comply/tests/test_runner.py",
@@ -3535,6 +3669,17 @@
    ]
   },
   {
+   "id": "skill:terraform-patterns",
+   "name": "terraform-patterns",
+   "kind": "skill",
+   "description": "Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workflows, and CI. Use when writing or reviewing .tf files, structuring modules or environments, configuring backends and state locking, or debugging plan drift, state, and provider errors.",
+   "path": "skills/terraform-patterns/SKILL.md",
+   "base": "skills/terraform-patterns",
+   "files": [
+    "skills/terraform-patterns/SKILL.md"
+   ]
+  },
+  {
    "id": "skill:test-collaboration",
    "name": "test-collaboration",
    "kind": "skill",
@@ -3596,6 +3741,17 @@
     "skills/typescript-patterns/SKILL.md"
    ],
    "merged_into": "engineering/skills/software-l2-build/references/typescript-patterns.md"
+  },
+  {
+   "id": "skill:ui-canvas",
+   "name": "ui-canvas",
+   "kind": "skill",
+   "description": "Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, tests it, chats with you, and clicks Save and Finish. You then turn the exported edited markup into the production component. Use before committing or rebuilding a feature just to check a visual change.",
+   "path": "skills/ui-canvas/SKILL.md",
+   "base": "skills/ui-canvas",
+   "files": [
+    "skills/ui-canvas/SKILL.md"
+   ]
   },
   {
    "id": "skill:ui-demo",
@@ -3744,6 +3900,17 @@
    ]
   },
   {
+   "id": "skill:web-perimeter-owasp-2025-audit",
+   "name": "web-perimeter-owasp-2025-audit",
+   "kind": "skill",
+   "description": "Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning (X-Forwarded-Host), supply chain manifest exposure, git object dumping prevention (/.git/HEAD), cryptographic headers, and AI crawler boundary governance (llms.txt, robots.txt). Use when auditing production domains, configuring Cloudflare/Vercel/Nginx edge security, or preparing pre-launch perimeter checks.",
+   "path": "skills/web-perimeter-owasp-2025-audit/SKILL.md",
+   "base": "skills/web-perimeter-owasp-2025-audit",
+   "files": [
+    "skills/web-perimeter-owasp-2025-audit/SKILL.md"
+   ]
+  },
+  {
    "id": "skill:windows-desktop-e2e",
    "name": "windows-desktop-e2e",
    "kind": "skill",
@@ -3774,6 +3941,19 @@
    "base": "skills/x-api",
    "files": [
     "skills/x-api/SKILL.md"
+   ]
+  },
+  {
+   "id": "skill:yoruba-localization-testing",
+   "name": "yoruba-localization-testing",
+   "kind": "skill",
+   "description": "Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility.",
+   "path": "skills/yoruba-localization-testing/SKILL.md",
+   "base": "skills/yoruba-localization-testing",
+   "files": [
+    "skills/yoruba-localization-testing/SKILL.md",
+    "skills/yoruba-localization-testing/examples/localization.mjs",
+    "skills/yoruba-localization-testing/examples/localization.test.mjs"
    ]
   },
   {
@@ -4097,6 +4277,17 @@
    "base": "",
    "files": [
     "agents/gan-planner.md"
+   ]
+  },
+  {
+   "id": "agent:gdscript-reviewer",
+   "name": "gdscript-reviewer",
+   "kind": "agent",
+   "description": "Expert GDScript and Godot 4 code reviewer specializing in static typing, scene and node design, signals, lifecycle safety, resources, and performance. Use for all GDScript changes. MUST BE USED for Godot projects.",
+   "path": "agents/gdscript-reviewer.md",
+   "base": "",
+   "files": [
+    "agents/gdscript-reviewer.md"
    ]
   },
   {
@@ -5612,6 +5803,17 @@
    "base": "",
    "files": [
     "commands/token-card.md"
+   ]
+  },
+  {
+   "id": "command:ui-canvas",
+   "name": "ui-canvas",
+   "kind": "command",
+   "description": "Preview a UI component mockup in the browser UI Canvas where the user hand-edits it (move, resize, text, delete, restyle), tests it across viewports, chats with you, and clicks Save and Finish; you then build the exported design for real. Thin entrypoint over the ui-canvas skill.",
+   "path": "commands/ui-canvas.md",
+   "base": "",
+   "files": [
+    "commands/ui-canvas.md"
    ]
   },
   {
