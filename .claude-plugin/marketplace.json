@@ -61,10 +61,12 @@
     {
       "name": "personal",
       "source": "./plugins/personal",
-      "description": "Amir's own working set: NEXUS project coordination, morning brief, memory import, skill authoring, privacy/legal compliance, and the trading desk.",
+      "description": "Amir's own working set: NEXUS project coordination, morning brief, memory import, skill authoring, privacy/legal compliance, the trading desk, and ISACA / ISC2 CPE sync.",
       "category": "skills",
       "tags": [
         "import-memory",
+        "isaca-cpe-sync",
+        "isaca-isc2-cpe-sync",
         "morning",
         "nexus",
         "privacy-legal",
@@ -252,6 +254,30 @@
         "financial-model-review",
         "ic-sim",
         "market-sizing"
+      ]
+    },
+    {
+      "name": "founder-marketing",
+      "source": "./plugins/founder-marketing",
+      "description": "Fifteen marketing, copywriting and product skills for founders: go-to-market plan, PRD, pricing, competitor intel, CRO, lead magnets, outreach, SOPs, strategic planning, viral hooks, and LinkedIn and X writers. Vendored from ognjengt/founder-skills (MIT).",
+      "version": "1.0.0",
+      "category": "skills",
+      "tags": [
+        "brand-copywriter",
+        "competitor-intel",
+        "cro-optimization",
+        "go-to-market-plan",
+        "lead-magnet-generator",
+        "linkedin-writer",
+        "marketing-ideas",
+        "outreach-specialist",
+        "prd-generator",
+        "pricing-strategist",
+        "product-hunt-launch-plan",
+        "sop-creator",
+        "strategic-planning",
+        "viral-hook-creator",
+        "x-writer"
       ]
     }
   ]

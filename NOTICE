@@ -50,3 +50,8 @@ plugins/founder-skills
 Each was copied as published; only the upstream marketplace.json and .github
 directories were left out. They are pinned at the commits above and do not
 track upstream.
+
+plugins/founder-marketing
+  Source: https://github.com/ognjengt/founder-skills (commit a45931c), the skills/
+  directory, published here under the plugin name founder-marketing.
+  MIT License, Ognjen Gatalo. Full text: plugins/founder-marketing/LICENSE

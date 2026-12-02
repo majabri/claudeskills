@@ -2,7 +2,7 @@
 
 Amir Jabri's Claude skills, kept in one place so they can be edited once and picked up everywhere.
 
-**118 skills in 15 installable plugins.** One folder per skill — edit `SKILL.md`, commit, push, and every machine that has the marketplace picks it up on the next update.
+**135 skills in 16 installable plugins.** One folder per skill — edit `SKILL.md`, commit, push, and every machine that has the marketplace picks it up on the next update.
 
 ## Install
 
@@ -111,9 +111,9 @@ Visual and creative work: canvas design, algorithmic art, brand guidelines, them
 | `theme-factory` | `creative:theme-factory` | Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fo… |
 
 
-### `personal` — 6 skills
+### `personal` — 8 skills
 
-Amir's own working set: NEXUS project coordination, morning brief, memory import, skill authoring, privacy/legal compliance, and the trading desk.
+Amir's own working set: NEXUS project coordination, morning brief, memory import, skill authoring, privacy/legal compliance, the trading desk, and ISACA / ISC2 CPE sync.
 
 | skill | invoked as | description |
 |---|---|---|
@@ -123,7 +123,8 @@ Amir's own working set: NEXUS project coordination, morning brief, memory import
 | `privacy-legal` | `personal:privacy-legal` | Privacy and legal compliance skill for SaaS and career platforms. Covers GDPR, CCPA/CPRA, PIPEDA, UAE/KSA data protection laws, EU AI Act hiring rules, consent … |
 | `skill-creator` | `personal:skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an e… |
 | `trading-desk` | `personal:trading-desk` | Expert trading desk, chart analyst and risk officer for Amir's investment-pal / Investment OS — swing trading, short selling, options (single-leg, spreads, cove… |
-
+| `isaca-cpe-sync` | `personal:isaca-cpe-sync` | Sync the ISACA CPE Tracker Sheet into MyISACA: enter every unreported row as a CPE record, then tick Reported. |
+| `isaca-isc2-cpe-sync` | `personal:isaca-isc2-cpe-sync` | Sync the ISACA & ISC2 CPE Tracker Sheet into MyISACA and the ISC2 CPE portal, then tick the Reported boxes. |
 
 ### `lovable` — 2 skills — v2.0.0
 
@@ -291,3 +292,25 @@ Fundraising-grade analysis by lool ventures: cap table, competitive positioning,
 | `financial-model-review` | `founder-skills:financial-model-review` | Reviews startup financial models for investor readiness: validates unit economics, stress-tests runway scenarios, and benchmarks metrics against stage-appropria… |
 | `ic-sim` | `founder-skills:ic-sim` | Simulates a realistic VC Investment Committee: three partner archetypes debate a startup's merits, concerns, and deal terms, scored across 28 dimensions. Use wh… |
 | `market-sizing` | `founder-skills:market-sizing` | Builds credible TAM/SAM/SOM analysis with external validation and sensitivity testing for startup fundraising: top-down, bottom-up, or both. Use when the user a… |
+
+### `founder-marketing` — 15 skills — v1.0.0
+
+Marketing, copywriting and product skills for founders. Vendored from [ognjengt/founder-skills](https://github.com/ognjengt/founder-skills) (MIT) at commit `a45931c`; no longer tracks upstream. Renamed from the upstream plugin name `founder-skills` to avoid clashing with the lool ventures plugin; skill names are unchanged.
+
+| skill | invoked as | description |
+|---|---|---|
+| `brand-copywriter` | `founder-marketing:brand-copywriter` | Writes marketing copy using proven copywriting frameworks. Use when user needs copy for ads (Facebook, Instagram, TikTok, YouTube), landing pages, sales pages,… |
+| `competitor-intel` | `founder-marketing:competitor-intel` | Analyzes competitors using web research to provide verified business metrics, actionable leverage strategies, and predicted next moves. Use when user needs comp… |
+| `cro-optimization` | `founder-marketing:cro-optimization` | Analyzes landing pages and provides detailed CRO (Conversion Rate Optimization) recommendations. Use when user provides a landing page URL or HTML/CSS code and… |
+| `go-to-market-plan` | `founder-marketing:go-to-market-plan` | Analyzes the founder's business context to deliver 3 best go-to-market strategies tailored to their current stage, product, and market. Asks up to 10 diagnostic… |
+| `lead-magnet-generator` | `founder-marketing:lead-magnet-generator` | Creates viral lead magnet posts that drive comments and DMs. Produces 2 versions - a quick punchy format and a detailed format with bullet points. Use when user… |
+| `linkedin-writer` | `founder-marketing:linkedin-writer` | Creates viral LinkedIn posts using proven formats, post templates, and voice matching. Use when user needs engaging, high-performing posts for LinkedIn. |
+| `marketing-ideas` | `founder-marketing:marketing-ideas` | Produces the best marketing ideas for your business by analyzing your FOUNDER_CONTEXT and matching it against a curated database of 170+ proven marketing strate… |
+| `outreach-specialist` | `founder-marketing:outreach-specialist` | Crafts high-converting outreach messages and email sequences for cold outreach, LinkedIn DMs, and follow-ups. Use when user needs personalized outreach messages… |
+| `prd-generator` | `founder-marketing:prd-generator` | Generates professional PRD (Product Requirements Document) files optimized for AI coding tools. Takes a rough product idea, asks clarifying questions, and outpu… |
+| `pricing-strategist` | `founder-marketing:pricing-strategist` | Builds comprehensive pricing strategies by reading business context and asking targeted questions interactively. Use when user needs pricing plans, tier structu… |
+| `product-hunt-launch-plan` | `founder-marketing:product-hunt-launch-plan` | Creates a comprehensive, personalized Product Hunt launch plan to rank #1. Use when user needs a step-by-step Product Hunt launch strategy, launch checklist, or… |
+| `sop-creator` | `founder-marketing:sop-creator` | Creates detailed Standard Operating Procedures (SOPs) for business processes. Use when user needs SOPs, process documentation, operational guides, workflow docu… |
+| `strategic-planning` | `founder-marketing:strategic-planning` | Analyzes the founder's business context to deliver the 3 highest-impact next moves for growth (marketing or sales). Asks up to 10 diagnostic questions when need… |
+| `viral-hook-creator` | `founder-marketing:viral-hook-creator` | Creates viral social media hooks using proven psychological patterns and trigger words. Use when user needs attention-grabbing openings for posts, threads, vide… |
+| `x-writer` | `founder-marketing:x-writer` | Creates viral X (Twitter) posts using proven formats, post templates, and creator voice matching. Use when user needs engaging, high-performing posts for X/Twit… |

@@ -1,0 +1,11 @@
+{
+  "name": "founder-marketing",
+  "displayName": "Founder Marketing",
+  "description": "Fifteen marketing, copywriting and product skills for founders: go-to-market plan, PRD, pricing, competitor intel, CRO, lead magnets, outreach, SOPs, strategic planning, viral hooks, and LinkedIn and X writers.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ognjen Gatalo (vendored by Amir Jabri)",
+    "url": "https://github.com/ognjengt/founder-skills"
+  },
+  "license": "MIT"
+}
