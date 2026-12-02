@@ -22,7 +22,7 @@ Not tax or legal advice; confirm specifics with a CPA / Fidelity.
 - Cost: debit balance × annual rate ÷ 360 per day (broker convention). Rate must come
   from ips_lite / Fidelity statement, never a hardcoded literal (ADR-APP-007).
 - IPS C3 margin cap governs total margin usage.
-- Balance identity (verified from Amir's Fidelity data): cash market value + margin
+- Balance identity (verified from the user's Fidelity data): cash market value + margin
   market value − net debit = total portfolio value.
 
 ## 3. Wash sale rule (IRC §1091)

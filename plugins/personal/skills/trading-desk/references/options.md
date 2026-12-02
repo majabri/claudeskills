@@ -14,7 +14,7 @@
 - Premium = intrinsic value + extrinsic (time value). Only extrinsic decays.
 - Weeklies and 0DTE exist on many names; short-dated = high gamma, fast decay.
 - Brokers gate strategies by **option approval level** (covered → long options →
-  spreads → uncovered). Confirm Amir's Fidelity level before proposing a structure.
+  spreads → uncovered). Confirm the user's Fidelity level before proposing a structure.
   IRAs typically allow covered calls, cash-secured puts, long options, and sometimes
   defined-risk spreads — never naked calls.
 
@@ -69,7 +69,7 @@ Use `scripts/trade_math.py greeks` for Black-Scholes estimates when the chain la
 - **Calendars/diagonals**: sell near-term, buy longer-term; profit from theta
   differential and IV term structure — advanced, needs active management.
 - **Undefined-risk short options (naked calls, short strangles)**: out of scope for
-  this account set unless Amir explicitly sets it as policy.
+  this account set unless the user explicitly sets it as policy.
 
 ## 6. Picking the contract
 - **Liquidity first**: bid-ask spread ≤ ~5–10% of mid (tighter for large trades),

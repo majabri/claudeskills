@@ -9,7 +9,7 @@ The single most important skill. Setups decide *whether*; sizing decides *surviv
 - Options: contracts = floor(risk budget ÷ (max loss per contract))
 Then cap by: IPS concentration (C2), margin cap (C3), liquidity, and heat.
 
-Risk % per trade is a policy number for Amir to set and sign off (money-adjacent).
+Risk % per trade is a policy number for the user to set and sign off (money-adjacent).
 Compute it on **equity (net liquidation value)**, never on margin buying power.
 
 ## 1a. How to choose the risk % (evidence, not vibes)

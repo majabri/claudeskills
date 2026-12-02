@@ -116,4 +116,4 @@ dislocation.
 4. Tail layer: small, budgeted far-OTM index puts, bought when IV is low.
 5. Review: quarterly hedge P&L vs budget; did the hedge fire when needed?
 Every numeric parameter here (hedge ratio, budget, trend trigger) is money-adjacent
-→ proposed ADR line items for Amir's sign-off.
+→ proposed ADR line items for the user's sign-off.
