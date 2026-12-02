@@ -22,8 +22,8 @@ SKILL_DIR = Path(__file__).resolve().parent.parent
 
 
 def data_dir() -> Path:
-    """CROSSPOST_DATA_DIR, else <skill>/.data if present, else ~/.social-crosspost."""
-    default = SKILL_DIR / ".data" if (SKILL_DIR / ".data").is_dir() else Path.home() / ".social-crosspost"
+    """CROSSPOST_DATA_DIR (set by the cloud workflow), else <skill>/.data (git-ignored)."""
+    default = SKILL_DIR / ".data"
     d = Path(os.environ.get("CROSSPOST_DATA_DIR", default)).expanduser()
     d.mkdir(parents=True, exist_ok=True)
     return d
