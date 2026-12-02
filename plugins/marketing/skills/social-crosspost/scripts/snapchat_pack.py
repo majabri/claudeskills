@@ -5,7 +5,8 @@ Snapchat's posting API is allowlist-only, so until Snap enables it this builds a
 the user uploads in Snapchat's Profile Manager (profile.snapchat.com), which can schedule
 Spotlight/Story posts up to 30 days ahead.
 
-  python3 scripts/snapchat_pack.py [--out ~/Movies/"Snapchat Kings"] [--days 7]
+  python3 scripts/snapchat_pack.py --out "<project folder>/Snapchat Kings" [--days 7]
+  (Amir's project folder: Google Drive My Drive/Projects/Social Media Management)
 
 Reads IG_ACCESS_TOKEN / IG_USER_ID from .data/.env. Standard library only.
 Each reel is packed once (remembered in <out>/.packed.json).
@@ -66,7 +67,8 @@ def spotlight_caption(caption: str) -> str:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=str(Path.home() / "Movies" / "Snapchat Kings"))
+    ap.add_argument("--out", required=True,
+                    help="folder for the packs, e.g. <project folder>/Snapchat Kings")
     ap.add_argument("--days", type=int, default=7)
     args = ap.parse_args()
     out = Path(args.out).expanduser()
