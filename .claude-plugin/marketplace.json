@@ -107,7 +107,7 @@
       "name": "marketing",
       "source": "./plugins/marketing",
       "description": "Create content, plan campaigns, and analyze performance across marketing channels. Maintain brand voice consistency, track competitors, and report on what's working.",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "category": "knowledge-work",
       "tags": [
         "brand-review",
