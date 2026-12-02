@@ -189,17 +189,38 @@
     "18115710776150928": {
       "permalink": "https://www.instagram.com/reel/DfipuRxsYdh/",
       "timestamp": "2026-11-10T00:46:57+0000",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "id": "X5nCo7Cs-Hw",
+          "url": "https://youtu.be/X5nCo7Cs-Hw",
+          "privacy": "public",
+          "at": "2026-12-02T14:41:12+00:00"
+        }
+      }
     },
     "18643107535007020": {
       "permalink": "https://www.instagram.com/reel/DfiGmQNJ1wJ/",
       "timestamp": "2026-11-09T19:39:57+0000",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "id": "tlsTcX562Tc",
+          "url": "https://youtu.be/tlsTcX562Tc",
+          "privacy": "public",
+          "at": "2026-12-02T14:41:10+00:00"
+        }
+      }
     },
     "18176723002459252": {
       "permalink": "https://www.instagram.com/reel/DfhWdOwhlq2/",
       "timestamp": "2026-11-09T12:39:22+0000",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "id": "3EzLWMa7wPA",
+          "url": "https://youtu.be/3EzLWMa7wPA",
+          "privacy": "public",
+          "at": "2026-12-02T14:41:07+00:00"
+        }
+      }
     },
     "18150997801560911": {
       "permalink": "https://www.instagram.com/reel/Df0kHOLzyqL/",
@@ -2258,6 +2279,10 @@
       "at": "2026-11-27T22:33:21+00:00",
       "reason": "PAUSED: TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.",
       "paused": true
+    },
+    "youtube": {
+      "at": "2026-12-02T14:41:13+00:00",
+      "reason": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
     }
   },
   "compilations": {
