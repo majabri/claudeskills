@@ -6,3 +6,6 @@
 .claude/settings.local.json
 /save-token.sh
 /save-signin.sh
+
+# local Snapchat packs (videos for manual scheduling) written into the working copy
+/Snapchat Kings/
