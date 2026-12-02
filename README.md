@@ -122,7 +122,7 @@ Amir's own working set: NEXUS project coordination, morning brief, memory import
 | `nexus` | `personal:nexus` | NEXUS v2.0 — Neural Exchange & Unified Coordination System. Full-scale autonomous AI project manager for Claude Chat and Cowork sessions. Triggers on: start nex… |
 | `privacy-legal` | `personal:privacy-legal` | Privacy and legal compliance skill for SaaS and career platforms. Covers GDPR, CCPA/CPRA, PIPEDA, UAE/KSA data protection laws, EU AI Act hiring rules, consent … |
 | `skill-creator` | `personal:skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an e… |
-| `trading-desk` | `personal:trading-desk` | Expert trading desk, chart analyst and risk officer for Amir's investment-pal / Investment OS — swing trading, short selling, options (single-leg, spreads, cove… |
+| `trading-desk` | `personal:trading-desk` | Expert trading desk, chart analyst and risk officer for investment-pal — swing trading, short selling, options, portfolio hedging, risk-per-trade policy, chart… |
 | `isaca-cpe-sync` | `personal:isaca-cpe-sync` | Sync the ISACA CPE Tracker Sheet into MyISACA: enter every unreported row as a CPE record, then tick Reported. |
 | `isaca-isc2-cpe-sync` | `personal:isaca-isc2-cpe-sync` | Sync the ISACA & ISC2 CPE Tracker Sheet into MyISACA and the ISC2 CPE portal, then tick the Reported boxes. |
 
@@ -153,7 +153,7 @@ Speed up contract review, NDA triage, and compliance workflows for in-house lega
 | `vendor-check` | `legal:vendor-check` | Check the status of existing agreements with a vendor across all connected systems — CLM, CRM, email, and document storage — with gap analysis and upcoming dead… |
 
 
-### `marketing` — 8 skills — v1.2.0
+### `marketing` — 9 skills — v1.2.0
 
 Create content, plan campaigns, and analyze performance across marketing channels. Maintain brand voice consistency, track competitors, and report on what's working.
 
@@ -167,7 +167,7 @@ Create content, plan campaigns, and analyze performance across marketing channel
 | `email-sequence` | `marketing:email-sequence` | Design and draft multi-email sequences with full copy, timing, branching logic, exit conditions, and performance benchmarks. Use when building onboarding, lead … |
 | `performance-report` | `marketing:performance-report` | Build a marketing performance report with key metrics, trend analysis, wins and misses, and prioritized optimization recommendations. Use when wrapping a campai… |
 | `seo-audit` | `marketing:seo-audit` | Run a comprehensive SEO audit — keyword research, on-page analysis, content gaps, technical checks, and competitor comparison. Use when assessing a site's SEO h… |
-
+| `social-crosspost` | `marketing:social-crosspost` | Cross-post videos from the user's own Instagram Business/Creator account to YouTube (incl. Shorts) and TikTok (X optional) using official APIs and free self-run… |
 
 ### `data` — 10 skills — v1.1.0
 
