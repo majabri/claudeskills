@@ -7,16 +7,21 @@ REPO="${1:-majabri/claudeskills}"
 DIR="$(cd "$(dirname "$0")/.." && pwd)"
 command -v gh >/dev/null || { echo "Install the GitHub CLI first: brew install gh  (then: gh auth login)"; exit 1; }
 gh auth status >/dev/null 2>&1 || { echo "Sign in first: gh auth login"; exit 1; }
-ENVF="$DIR/.data/.env"
-# A key that encrypts refreshed sign-ins in the cloud (made once, kept in .data/.env)
+SKILL_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+# data folder: CROSSPOST_DATA_DIR, else ~/.config/social-crosspost (private, not synced), else <skill>/.data
+if [ -n "${CROSSPOST_DATA_DIR:-}" ]; then DATA="$CROSSPOST_DATA_DIR"
+elif [ -d "$HOME/.config/social-crosspost" ]; then DATA="$HOME/.config/social-crosspost"
+else DATA="$SKILL_DIR/.data"; fi
+ENVF="$DATA/.env"
+# A key that encrypts refreshed sign-ins in the cloud (made once, kept in the data folder's .env)
 if ! grep -q '^CROSSPOST_TOKEN_KEY=.' "$ENVF"; then
   printf '\nCROSSPOST_TOKEN_KEY=%s\n' "$(openssl rand -base64 32 | tr '+/' '-_')" >> "$ENVF"
 fi
 TMP="$(mktemp)"; trap 'rm -f "$TMP"' EXIT
-python3 - "$DIR" > "$TMP" <<'PY'
+python3 - "$DATA" > "$TMP" <<'PY'
 import json, sys
 from pathlib import Path
-d = Path(sys.argv[1]) / ".data"
+d = Path(sys.argv[1])
 env = {}
 for line in (d / ".env").read_text().splitlines():
     line = line.split(" #")[0].strip()

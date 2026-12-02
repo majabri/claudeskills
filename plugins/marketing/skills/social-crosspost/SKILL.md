@@ -10,7 +10,11 @@ call each platform's official API with the user's own developer apps. No scrapin
 
 ## Where the scripts run
 
-Run from the skill folder. Private data lives in `.data/` beside the scripts (git-ignored);
+Run from the skill folder. Private data (keys, sign-ins, run state) lives in the data folder:
+`CROSSPOST_DATA_DIR` if set, else `~/.config/social-crosspost` if it exists (private, outside
+Google Drive/iCloud), else `.data/` beside the scripts (git-ignored). `python3 scripts/common.py`
+prints which one is in use. In Claude's device shell, set `CROSSPOST_DATA_DIR` to the mounted
+private folder. Never put the data folder inside a synced folder or the repo;
 packages in `.pylib/` (`pip install --target .pylib -r requirements.txt`).
 
 1. **User's computer (preferred)**: through the device shell when this session is linked to
@@ -42,10 +46,10 @@ If `python3 scripts/crosspost.py doctor` shows platforms not ready, follow
 - The user signs in, accepts terms and clicks sign-in popups themselves.
 - Keys and tokens never go through chat or through Claude: the user clicks Copy on the
   developer page and runs `bash scripts/save-token.sh <KEY>` in Terminal. Non-secret IDs
-  (client key/ID, IG_USER_ID) Claude may write to `.data/.env` directly.
+  (client key/ID, IG_USER_ID) Claude may write to the data folder's `.env` directly.
 - Sign-ins are two steps: `auth.py start <platform>` prints a link; after approving, the user
   copies the landing address and runs `bash scripts/save-signin.sh`; then Claude runs
-  `auth.py finish "$(cat .data/landed_url.txt)"` and clears the file.
+  `auth.py finish "$(cat "$(python3 scripts/common.py)/landed_url.txt")"` and clears the file.
 - After setup, run `baseline` once so the back catalog isn't reposted. Ask first if the user
   wants older videos posted.
 
@@ -121,7 +125,7 @@ If `python3 scripts/crosspost.py doctor` shows platforms not ready, follow
   manager / profile-api-dev-support@snapchat.com). Until approved, `scripts/snapchat_pack.py`
   builds a weekly folder (Kings episodes + ≤160-char Spotlight captions + suggested times)
   for the user to schedule in Snapchat Profile Manager. OAuth app "Kings Reels Sync" exists;
-  SNAP_CLIENT_ID / SNAP_CLIENT_SECRET and the refresh token are in .data on the Mac.
+  SNAP_CLIENT_ID / SNAP_CLIENT_SECRET and the refresh token are in the data folder on the Mac.
 - **X** (optional, off by default): pay-per-use, no free tier. Links are stripped by default (`X_STRIP_LINKS=true`)
   because a link raises the price. Videos over 140s are skipped (`X_MAX_SECONDS`).
 

@@ -2,7 +2,12 @@
 # Saves a value currently on your clipboard into the private settings file.
 #   bash scripts/save-token.sh                -> Instagram token (IG_ACCESS_TOKEN)
 #   bash scripts/save-token.sh YT_CLIENT_SECRET
-ENV="$(cd "$(dirname "$0")/.." && pwd)/.data/.env"
+SKILL_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+# data folder: CROSSPOST_DATA_DIR, else ~/.config/social-crosspost (private, not synced), else <skill>/.data
+if [ -n "${CROSSPOST_DATA_DIR:-}" ]; then DATA="$CROSSPOST_DATA_DIR"
+elif [ -d "$HOME/.config/social-crosspost" ]; then DATA="$HOME/.config/social-crosspost"
+else DATA="$SKILL_DIR/.data"; fi
+ENV="$DATA/.env"
 KEY="${1:-IG_ACCESS_TOKEN}"
 VAL="$(pbpaste | tr -d '[:space:]')"
 if [ -z "$VAL" ] || [ ${#VAL} -lt 10 ]; then

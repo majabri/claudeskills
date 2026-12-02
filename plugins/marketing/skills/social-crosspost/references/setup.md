@@ -1,6 +1,7 @@
 # One-time setup
 
-About an hour of clicking. Everything private lives in `<skill>/.data/` (git-ignored):
+About an hour of clicking. Everything private lives in the data folder, `~/.config/social-crosspost`
+(private, not synced; `python3 scripts/common.py` prints the folder in use):
 `.env` (settings and keys), `tokens.json` (sign-ins), `state.json` (what was posted), `videos/`.
 
 Never paste a key or token into a chat. Copy it, then run one of the helpers in Terminal on your Mac:
@@ -14,7 +15,7 @@ bash scripts/save-signin.sh                      # the address you landed on aft
 
 ## 0. Install
 ```bash
-mkdir -p .data && cp assets/.env.example .data/.env
+mkdir -m 700 -p ~/.config/social-crosspost && cp assets/.env.example ~/.config/social-crosspost/.env
 pip install --target .pylib -r requirements.txt   # scripts find .pylib automatically
 ```
 
@@ -30,7 +31,7 @@ automate Facebook or Meta pages (see SKILL.md, Meta safety rules).
    asked. (If it asks you to accept a tester invite first: instagram.com → Settings →
    Apps and websites → Tester Invites.)
 4. Copy the token (it starts with `IG`), run `bash scripts/save-token.sh`, and make sure
-   `IG_USER_ID` in `.data/.env` is **empty**. `crosspost.py doctor` should show
+   `IG_USER_ID` in the data folder's `.env` is **empty**. `crosspost.py doctor` should show
    `"instagram_connection": "instagram_login"`.
 5. Cloud: run `bash scripts/push-secrets.sh`. It also creates `CROSSPOST_TOKEN_KEY`, so the
    job can refresh this ~60-day token itself and keep it encrypted (`tokens.enc`).
@@ -50,7 +51,7 @@ automate Facebook or Meta pages (see SKILL.md, Meta safety rules).
    Open it in your normal browser, approve (Advanced → Go to app for the unverified notice).
    On the "can't be reached" page, copy the address, then:
    ```bash
-   bash scripts/save-signin.sh && python3 scripts/auth.py finish "$(cat .data/landed_url.txt)"
+   bash scripts/save-signin.sh && python3 scripts/auth.py finish "$(cat "$(python3 scripts/common.py)/landed_url.txt")"
    ```
 
 ## 3. TikTok
@@ -76,7 +77,7 @@ TikTok does not audit personal posting tools, so our own app stays on drafts. In
    `bash scripts/save-token.sh BUFFER_API_KEY`.
 3. `BUFFER_TIKTOK_CHANNEL_ID` = the id in the channel's Buffer URL
    (publish.buffer.com/channels/<id>/schedule).
-4. Cloud: `gh secret set BUFFER_API_KEY` (from .data/.env), and set both in the workflow env.
+4. Cloud: `gh secret set BUFFER_API_KEY` (from the data folder's .env), and set both in the workflow env.
 Buffer fetches the video from Instagram's media_url, so posts are scheduled ~3 minutes out.
 Free plan: 3 channels, 10 scheduled posts per channel, 3,000 API requests a month.
 

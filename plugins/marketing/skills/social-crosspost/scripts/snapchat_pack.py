@@ -8,7 +8,7 @@ Spotlight/Story posts up to 30 days ahead.
   python3 scripts/snapchat_pack.py --out "<project folder>/Snapchat Kings" [--days 7]
   (Amir's project folder: Google Drive My Drive/Projects/Social Media Management)
 
-Reads IG_ACCESS_TOKEN / IG_USER_ID from .data/.env. Standard library only.
+Reads IG_ACCESS_TOKEN / IG_USER_ID from .env in the data folder (common.find_data_dir). Standard library only.
 Each reel is packed once (remembered in <out>/.packed.json).
 """
 from __future__ import annotations
@@ -21,6 +21,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from common import find_data_dir
+
 SKILL = Path(__file__).resolve().parent.parent
 TAG = "#dadandhislittlekings"
 SPOTLIGHT_MAX = 160          # Spotlight description limit
@@ -29,7 +31,7 @@ SLOTS = ["8:30 AM", "4:30 PM", "7:30 PM"]
 
 def _env() -> dict:
     out = {}
-    for line in (SKILL / ".data" / ".env").read_text().splitlines():
+    for line in (find_data_dir() / ".env").read_text().splitlines():
         if "=" in line and not line.lstrip().startswith("#"):
             k, v = line.split("=", 1)
             out[k.strip()] = v.strip()
