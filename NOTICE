@@ -30,3 +30,23 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+Founder skill plugins (vendored unmodified, 2026-12-01)
+-------------------------------------------------------
+plugins/founder-skill
+  Source: https://github.com/Jakeschincariol/founder-skill (commit fd9385b)
+  MIT License, Copyright (c) 2026 Jake Schincariol. Full text: plugins/founder-skill/LICENSE
+
+plugins/founder
+  Source: https://github.com/emotixco/claude-skills-founder (commit ea6864c)
+  MIT License, Copyright (c) 2026 Emotix. Full text: plugins/founder/LICENSE
+
+plugins/founder-skills
+  Source: https://github.com/lool-ventures/founder-skills (commit 0c2153d), the
+  founder-skills/ plugin directory only.
+  Apache License 2.0, lool ventures. Full text: plugins/founder-skills/LICENSE
+
+Each was copied as published; only the upstream marketplace.json and .github
+directories were left out. They are pinned at the commits above and do not
+track upstream.

@@ -194,6 +194,65 @@
         "li-repurpose",
         "li-reply"
       ]
+    },
+    {
+      "name": "founder-skill",
+      "source": "./plugins/founder-skill",
+      "description": "Eleven skills that test a business before you launch it: a board, a competitor scout, a consumer panel of 100 buyer agents, pricing, the offer, a CFO, marketing, brand, operations, a launch plan and the business plan. Vendored from Jakeschincariol/founder-skill (MIT).",
+      "version": "1.0.0",
+      "category": "skills",
+      "tags": [
+        "founder-board",
+        "founder-brand",
+        "founder-cfo",
+        "founder-competitors",
+        "founder-consumer",
+        "founder-launch",
+        "founder-marketing",
+        "founder-offer",
+        "founder-ops",
+        "founder-plan",
+        "founder-pricing"
+      ]
+    },
+    {
+      "name": "founder",
+      "source": "./plugins/founder",
+      "description": "Startup founder skills: idea validation, competitor research, pricing, MVP scope, go-to-market, pitch decks, and fundraising. Outputs are saved to founder/ so each skill builds on the last. Vendored from emotixco/claude-skills-founder (MIT).",
+      "version": "2.4.1",
+      "category": "skills",
+      "tags": [
+        "competitor-matrix",
+        "email-sequence",
+        "fundraise-prep",
+        "go-to-market",
+        "landing-page",
+        "metrics-dashboard",
+        "mvp-scope",
+        "persona-gen",
+        "pitch-deck",
+        "pricing-strategy",
+        "product-brief",
+        "status",
+        "user-interviews",
+        "validate-idea"
+      ]
+    },
+    {
+      "name": "founder-skills",
+      "source": "./plugins/founder-skills",
+      "description": "Skills for startup founders by lool ventures: cap table, competitive positioning, deck review, financial model review, investment committee simulation, and market sizing. Vendored from lool-ventures/founder-skills (Apache-2.0).",
+      "version": "0.29.0",
+      "category": "skills",
+      "tags": [
+        "cap-table",
+        "competitive-positioning",
+        "deck-review",
+        "feedback",
+        "financial-model-review",
+        "ic-sim",
+        "market-sizing"
+      ]
     }
   ]
 }

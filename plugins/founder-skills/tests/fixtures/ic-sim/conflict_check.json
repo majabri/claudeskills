@@ -1,0 +1,20 @@
+{
+  "portfolio_size": 0,
+  "conflicts": [],
+  "summary": {
+    "total_checked": 0,
+    "conflict_count": 0,
+    "has_blocking_conflict": false,
+    "overall_severity": "clear"
+  },
+  "validation": {
+    "status": "valid",
+    "errors": []
+  },
+  "graded_against": {
+    "fund_profile": "2fdfd9c0517e817eed38dc82f02bbb2f715b669c778985f81dd820001fa6079b"
+  },
+  "metadata": {
+    "run_id": "fixture-ic-sim-001"
+  }
+}

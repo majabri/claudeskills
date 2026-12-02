@@ -2,7 +2,7 @@
 
 Amir Jabri's Claude skills, kept in one place so they can be edited once and picked up everywhere.
 
-**85 skills in 12 installable plugins.** One folder per skill — edit `SKILL.md`, commit, push, and every machine that has the marketplace picks it up on the next update.
+**118 skills in 15 installable plugins.** One folder per skill — edit `SKILL.md`, commit, push, and every machine that has the marketplace picks it up on the next update.
 
 ## Install
 
@@ -238,3 +238,56 @@ Run a LinkedIn account with Claude. Vendored from [Jakeschincariol/linkedin-agen
 | `li-dm` | `linkedin:li-dm` | Connection note, first message and two follow-ups. |
 | `li-inbox` | `linkedin:li-inbox` | Triage the inbox into lead / recruiter / peer / ask / spam. |
 | `li-audit` | `linkedin:li-audit` | Post-mortem on published posts by engagement rate and reach. |
+
+### `founder-skill` — 11 skills — v1.0.0
+
+Test a business before you launch it: a board review, competitor scout, a consumer panel of 100 buyer agents, pricing, offer, CFO, marketing, brand, operations, launch plan and business plan. Vendored from [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) (MIT) at commit `fd9385b`; no longer tracks upstream.
+
+| skill | invoked as | description |
+|---|---|---|
+| `founder-board` | `founder-skill:founder-board` | Your board of directors. Puts a business idea in front of a three-member board, each a sub-agent reading the idea through one published framework: the Offers le… |
+| `founder-brand` | `founder-skill:founder-brand` | Your brand designer. Names the business (with the trademark, domain and handle checks to run before falling in love with a name), writes the voice, a one-line p… |
+| `founder-cfo` | `founder-skill:founder-cfo` | Your CFO. Builds the unit economics of a business before money is spent: what one unit earns after its direct costs, the real profit margin at the planned volum… |
+| `founder-competitors` | `founder-skill:founder-competitors` | Maps every competitor and the gap they leave. Finds the direct competitors, indirect ones and the substitutes a buyer would use instead, from public sources onl… |
+| `founder-consumer` | `founder-skill:founder-consumer` | The consumer panel. Spins up a swarm of buyer sub-agents (default 100, --quick for 20) trained on the user's target customer, each with a different income, age,… |
+| `founder-launch` | `founder-skill:founder-launch` | Your launch lead. Builds a dated, step-by-step launch plan: a cheap real-world test first (a waitlist, a pre-sale or a pop-up with a real price, so real buyers… |
+| `founder-marketing` | `founder-skill:founder-marketing` | Your marketing director. Turns the buyer panel and the competitor map into positioning, the channels the target customer actually uses, a 30-day launch campaign… |
+| `founder-offer` | `founder-skill:founder-offer` | Builds an offer too good to refuse. Lists every problem the buyer hits on the way to the result they want, turns each into a solution, trims to what is cheap to… |
+| `founder-ops` | `founder-skill:founder-ops` | Your operations manager. Works out how the business actually runs on day one: suppliers and what they cost, who works when, the step-by-step routines for openin… |
+| `founder-plan` | `founder-skill:founder-plan` | Your business planner. Compiles everything the other founder skills wrote (the board's verdict, the competitors, the buyer panel, pricing, the offer, the CFO's… |
+| `founder-pricing` | `founder-skill:founder-pricing` | Finds the price buyers will actually pay. Reads the consumer panel's four price answers per buyer into a Van Westendorp price-sensitivity range (too cheap, a ba… |
+
+### `founder` — 14 skills — v2.4.1
+
+Startup founder workflow from idea validation to fundraising. Outputs are saved to a `founder/` folder in the project so each skill builds on the last. Vendored from [emotixco/claude-skills-founder](https://github.com/emotixco/claude-skills-founder) (MIT) at commit `ea6864c`; no longer tracks upstream.
+
+| skill | invoked as | description |
+|---|---|---|
+| `competitor-matrix` | `founder:competitor-matrix` | Research 5-8 real competitors and build a sourced feature comparison matrix, positioning gaps, threat ranking, and a niche to own. Use when a founder asks who e… |
+| `email-sequence` | `founder:email-sequence` | Write a 5-7 email onboarding or re-engagement sequence with subject lines, A/B variants, send timing, and complete copy under 150 words per email. Use when a fo… |
+| `fundraise-prep` | `founder:fundraise-prep` | Assess whether a startup is ready to raise, size the round and pick the instrument, build a 50-investor target list framework, and plan a 12-week raise. Use whe… |
+| `go-to-market` | `founder:go-to-market` | Plan a product launch from pre-launch audience building to a 90-day growth plan, with named communities, platform-specific launch tactics, channel rankings, and… |
+| `landing-page` | `founder:landing-page` | Write landing page copy section by section, from hero to final call to action, including FAQ and SEO metadata. Use when a founder needs copy for a new or existi… |
+| `metrics-dashboard` | `founder:metrics-dashboard` | Pick the 5 metrics that matter at a startup's current stage, with definitions, targets, actions when below target, a minimal tracking setup, and a weekly review… |
+| `mvp-scope` | `founder:mvp-scope` | Cut a feature wishlist down to the smallest MVP that delivers value. Triages features into must, should, and won't have, defines the critical user flow, recomme… |
+| `persona-gen` | `founder:persona-gen` | Create 3 distinct user personas with a day in the life, quotable pain points, current workarounds, buying behavior, and a priority matrix showing who to build f… |
+| `pitch-deck` | `founder:pitch-deck` | Outline a 12-slide investor pitch deck with a takeaway headline, content, visual, and speaker notes for every slide, plus appendix slides for Q&A. Use when a fo… |
+| `pricing-strategy` | `founder:pricing-strategy` | Design pricing for a product. Compares 6 pricing models, proposes 3 tiers with real prices and limits, checks unit economics, anchors against sourced competitor… |
+| `product-brief` | `founder:product-brief` | Turn a one-sentence startup idea into a structured product brief with problem, audience, value proposition, 5-7 MVP features, 90-day metrics, risks, and a go-to… |
+| `status` | `founder:status` | Read the founder/ folder and show where the company stands in one screen: what each skill decided, how old it is, which facts are recorded, what is still open,… |
+| `user-interviews` | `founder:user-interviews` | Write a 25-minute customer discovery interview script that follows The Mom Test, with screening criteria, exact wording, red flags, and a framework for analyzin… |
+| `validate-idea` | `founder:validate-idea` | Stress-test a startup idea before any code is written. Scores it on 7 dimensions, proposes 3 validation experiments under $200 each, and ends with a build, pivo… |
+
+### `founder-skills` — 7 skills — v0.29.0
+
+Fundraising-grade analysis by lool ventures: cap table, competitive positioning, deck review, financial model review, investment committee simulation and market sizing. Ships subagents and three local hooks (session start, pre-tool-use, stop). Vendored from [lool-ventures/founder-skills](https://github.com/lool-ventures/founder-skills) (Apache-2.0) at commit `0c2153d`; no longer tracks upstream.
+
+| skill | invoked as | description |
+|---|---|---|
+| `cap-table` | `founder-skills:cap-table` | Use for any cap-table number, mechanic, or date before a founder signs, from a single SAFE, note or warrant described in chat or a quick 'is this dilution reaso… |
+| `competitive-positioning` | `founder-skills:competitive-positioning` | Maps a startup's competitive landscape, scores moat strength across 6+ dimensions, and writes an investor-ready competition narrative with a positioning map. Us… |
+| `deck-review` | `founder-skills:deck-review` | Scores and strengthens startup pitch decks (pre-seed through Series A) against 35 investor-grade criteria grounded in Sequoia, DocSend, YC, a16z, and Carta data… |
+| `feedback` | `founder-skills:feedback` | Send feedback about founder-skills — report a bug, suggest an idea, ask for help, or share a win. Drafts your message and gives you a link to submit; nothing is… |
+| `financial-model-review` | `founder-skills:financial-model-review` | Reviews startup financial models for investor readiness: validates unit economics, stress-tests runway scenarios, and benchmarks metrics against stage-appropria… |
+| `ic-sim` | `founder-skills:ic-sim` | Simulates a realistic VC Investment Committee: three partner archetypes debate a startup's merits, concerns, and deal terms, scored across 28 dimensions. Use wh… |
+| `market-sizing` | `founder-skills:market-sizing` | Builds credible TAM/SAM/SOM analysis with external validation and sensitivity testing for startup fundraising: top-down, bottom-up, or both. Use when the user a… |

@@ -1,0 +1,299 @@
+{
+  "items": [
+    {
+      "id": "purpose_clear",
+      "category": "Narrative Flow",
+      "label": "Company purpose is clear and specific",
+      "status": "pass"
+    },
+    {
+      "id": "headlines_carry_story",
+      "category": "Narrative Flow",
+      "label": "Slide headlines are conclusions, not topics",
+      "status": "pass"
+    },
+    {
+      "id": "narrative_arc_present",
+      "category": "Narrative Flow",
+      "label": "Narrative follows Problem-Solution-Proof-Ask arc",
+      "status": "pass"
+    },
+    {
+      "id": "strongest_proof_early",
+      "category": "Narrative Flow",
+      "label": "Strongest proof appears by slide 4",
+      "status": "pass"
+    },
+    {
+      "id": "story_stands_alone",
+      "category": "Narrative Flow",
+      "label": "Deck tells story without narration",
+      "status": "pass"
+    },
+    {
+      "id": "problem_quantified",
+      "category": "Slide Content",
+      "label": "Problem slide quantifies pain",
+      "status": "fail",
+      "evidence": "Problem slide states pain qualitatively but gives no metric",
+      "notes": "Add a quantified cost-of-inaction figure"
+    },
+    {
+      "id": "solution_shows_workflow",
+      "category": "Slide Content",
+      "label": "Solution shows before\u2192after, not feature list",
+      "status": "pass"
+    },
+    {
+      "id": "why_now_has_catalyst",
+      "category": "Slide Content",
+      "label": "Why-now has genuine macro catalyst",
+      "status": "pass"
+    },
+    {
+      "id": "market_bottom_up",
+      "category": "Slide Content",
+      "label": "Market sizing uses bottom-up approach",
+      "status": "pass"
+    },
+    {
+      "id": "competition_honest",
+      "category": "Slide Content",
+      "label": "Competition section is honest and substantive",
+      "status": "warn",
+      "evidence": "Competition is a 2x2 with no named incumbents",
+      "notes": "Name the real alternatives"
+    },
+    {
+      "id": "business_model_clear",
+      "category": "Slide Content",
+      "label": "Business model explains money flow and margins",
+      "status": "pass"
+    },
+    {
+      "id": "gtm_has_proof",
+      "category": "Slide Content",
+      "label": "GTM slide has ICP, channel, and early proof",
+      "status": "pass"
+    },
+    {
+      "id": "team_has_depth",
+      "category": "Slide Content",
+      "label": "Team slide demonstrates founder-market fit",
+      "status": "pass"
+    },
+    {
+      "id": "stage_appropriate_structure",
+      "category": "Stage Fit",
+      "label": "Slide order matches stage-specific framework",
+      "status": "pass"
+    },
+    {
+      "id": "stage_appropriate_traction",
+      "category": "Stage Fit",
+      "label": "Traction metrics match stage expectations",
+      "status": "pass"
+    },
+    {
+      "id": "stage_appropriate_financials",
+      "category": "Stage Fit",
+      "label": "Financial projections match stage depth",
+      "status": "pass"
+    },
+    {
+      "id": "ask_ties_to_milestones",
+      "category": "Stage Fit",
+      "label": "Ask ties dollars to milestones to next round",
+      "status": "pass"
+    },
+    {
+      "id": "round_size_realistic",
+      "category": "Stage Fit",
+      "label": "Fundraising amount aligns with current benchmarks",
+      "status": "pass"
+    },
+    {
+      "id": "one_idea_per_slide",
+      "category": "Design & Readability",
+      "label": "One idea per slide",
+      "status": "pass"
+    },
+    {
+      "id": "minimal_text",
+      "category": "Design & Readability",
+      "label": "Big type, minimal paragraphs",
+      "status": "pass"
+    },
+    {
+      "id": "slide_count_appropriate",
+      "category": "Design & Readability",
+      "label": "Core deck is 10-12 slides",
+      "status": "pass"
+    },
+    {
+      "id": "consistent_design",
+      "category": "Design & Readability",
+      "label": "Consistent visual design language",
+      "status": "pass"
+    },
+    {
+      "id": "mobile_readable",
+      "category": "Design & Readability",
+      "label": "Readable on mobile without zoom",
+      "status": "pass"
+    },
+    {
+      "id": "no_vague_purpose",
+      "category": "Common Mistakes",
+      "label": "No vague or buzzwordy purpose statement",
+      "status": "pass"
+    },
+    {
+      "id": "no_nice_to_have_problem",
+      "category": "Common Mistakes",
+      "label": "Problem shows urgency, not a nice-to-have",
+      "status": "pass"
+    },
+    {
+      "id": "no_hype_without_proof",
+      "category": "Common Mistakes",
+      "label": "No hype without supporting evidence",
+      "status": "pass"
+    },
+    {
+      "id": "no_features_over_outcomes",
+      "category": "Common Mistakes",
+      "label": "Focuses on outcomes, not features",
+      "status": "pass"
+    },
+    {
+      "id": "no_dodged_competition",
+      "category": "Common Mistakes",
+      "label": "Competition slide exists and is substantive",
+      "status": "warn",
+      "weight": 0,
+      "evidence": "Carries no weight of its own; its result counts toward 'Competition section is honest and substantive'"
+    },
+    {
+      "id": "ai_retention_rebased",
+      "category": "AI Company",
+      "label": "AI retention measured from Month 3",
+      "status": "pass"
+    },
+    {
+      "id": "ai_cost_to_serve_shown",
+      "category": "AI Company",
+      "label": "Compute economics and margin trajectory shown",
+      "status": "pass"
+    },
+    {
+      "id": "ai_defensibility_beyond_model",
+      "category": "AI Company",
+      "label": "Defensibility beyond 'we use [foundation model]'",
+      "status": "pass"
+    },
+    {
+      "id": "ai_responsible_controls",
+      "category": "AI Company",
+      "label": "Responsible AI / risk controls addressed",
+      "status": "pass"
+    },
+    {
+      "id": "numbers_consistent",
+      "category": "Diligence Readiness",
+      "label": "Claims in deck are internally consistent",
+      "status": "pass"
+    },
+    {
+      "id": "data_room_ready",
+      "category": "Diligence Readiness",
+      "label": "Diligence materials referenced or available",
+      "status": "pass"
+    },
+    {
+      "id": "contact_info_present",
+      "category": "Diligence Readiness",
+      "label": "Contact information visible and correct",
+      "status": "pass"
+    }
+  ],
+  "summary": {
+    "total": 35,
+    "scored": 34,
+    "pass": 32,
+    "fail": 1,
+    "warn": 1,
+    "not_applicable": 0,
+    "score_pct": 95.6,
+    "overall_status": "strong",
+    "by_category": {
+      "Narrative Flow": {
+        "pass": 5,
+        "fail": 0,
+        "warn": 0,
+        "not_applicable": 0
+      },
+      "Slide Content": {
+        "pass": 6,
+        "fail": 1,
+        "warn": 1,
+        "not_applicable": 0
+      },
+      "Stage Fit": {
+        "pass": 5,
+        "fail": 0,
+        "warn": 0,
+        "not_applicable": 0
+      },
+      "Design & Readability": {
+        "pass": 5,
+        "fail": 0,
+        "warn": 0,
+        "not_applicable": 0
+      },
+      "Common Mistakes": {
+        "pass": 4,
+        "fail": 0,
+        "warn": 0,
+        "not_applicable": 0
+      },
+      "AI Company": {
+        "pass": 4,
+        "fail": 0,
+        "warn": 0,
+        "not_applicable": 0
+      },
+      "Diligence Readiness": {
+        "pass": 3,
+        "fail": 0,
+        "warn": 0,
+        "not_applicable": 0
+      }
+    },
+    "failed_items": [
+      {
+        "id": "problem_quantified",
+        "category": "Slide Content",
+        "label": "Problem slide quantifies pain",
+        "evidence": "Problem slide states pain qualitatively but gives no metric",
+        "notes": "Add a quantified cost-of-inaction figure"
+      }
+    ],
+    "warned_items": [
+      {
+        "id": "competition_honest",
+        "category": "Slide Content",
+        "label": "Competition section is honest and substantive",
+        "evidence": "Competition is a 2x2 with no named incumbents",
+        "notes": "Name the real alternatives"
+      }
+    ]
+  },
+  "validation": {
+    "status": "valid",
+    "errors": []
+  },
+  "metadata": {
+    "run_id": "fixture-deck-review-001"
+  }
+}

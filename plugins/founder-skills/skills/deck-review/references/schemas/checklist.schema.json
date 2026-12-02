@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "checklist",
+  "type": "object",
+  "required": ["metadata", "items", "summary"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["run_id"],
+      "properties": {"run_id": {"type": "string"}}
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "label", "status"],
+        "properties": {
+          "id": {"type": "string"},
+          "category": {"type": "string"},
+          "label": {"type": "string"},
+          "status": {"type": "string", "enum": ["pass", "fail", "warn", "not_applicable"]},
+          "verified_by": {
+            "type": "string",
+            "enum": ["measured", "inferred", "not_possible"],
+            "description": "How this criterion's judgement was reached. 'measured' = the property was directly observed with a tool that can observe it. 'inferred' = reasoned from other evidence. 'not_possible' = the assigned reviewer had no way to observe it. Optional; ABSENCE MEANS UNSTATED, which is not the same as 'measured'."
+          },
+          "evidence": {"type": "string"},
+          "notes": {"type": "string"},
+          "weight": {
+            "type": "integer",
+            "enum": [0],
+            "description": "Present only as 0, on a criterion that duplicates another: its status mirrors that criterion's and it is left out of every count and the score. ABSENCE MEANS 1 (counted)."
+          },
+          "scored_by": {
+            "type": "string",
+            "enum": ["arithmetic"],
+            "description": "Present only on numbers_consistent when its status was decided from the run's reconciliation rather than the reviewer's reading. ABSENCE MEANS the reviewer's status stands."
+          },
+          "reviewer_status": {
+            "type": "string",
+            "enum": ["pass", "fail", "warn", "not_applicable"],
+            "description": "Beside scored_by: the status the reviewer gave before the arithmetic decided it. Kept for measuring disagreement; never rendered."
+          }
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["total", "pass", "fail", "warn", "not_applicable", "score_pct", "overall_status"],
+      "properties": {
+        "total": {"type": "integer"},
+        "scored": {
+          "type": "integer",
+          "description": "Criteria that carry weight; pass + fail + warn + not_applicable equals this, not total. Absent on artifacts written before zero-weight criteria existed, where it equals total."
+        },
+        "pass": {"type": "integer"},
+        "fail": {"type": "integer"},
+        "warn": {"type": "integer"},
+        "not_applicable": {"type": "integer"},
+        "score_pct": {"type": "number"},
+        "overall_status": {"type": "string", "enum": ["strong", "solid", "needs_work", "major_revision"]}
+      }
+    },
+    "graded_against": {
+      "type": "object",
+      "description": "Written by checklist.py in producer mode (-o): the files this grade was checked against. slide_reviews.read_token is the token the grader echoed (equal to slide_reviews.json's metadata.read_token); each sha256 records the bytes of a file checklist.py opened, null when it was not given. Absent on a what-if rerun (stdout) and on files written before 0.19.2.",
+      "properties": {
+        "slide_reviews": {
+          "type": "object",
+          "properties": {
+            "read_token": {"type": "string"},
+            "sha256": {"type": "string"}
+          }
+        },
+        "inventory": {"type": ["string", "null"]},
+        "reconciliation": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

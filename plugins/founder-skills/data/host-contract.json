@@ -1,0 +1,3201 @@
+{
+  "asked_evidence": [
+    "host_line",
+    "form",
+    "after_hold",
+    "ask_user_question",
+    "plain_chat"
+  ],
+  "cli_codes": {
+    "bind": [
+      "RUN_ALREADY_BOUND",
+      "RUN_REFUSED"
+    ],
+    "closers": [
+      "RUN_ID_MISMATCH",
+      "RUN_SUPERSEDED",
+      "RUN_NOT_BOUND"
+    ],
+    "compose": [
+      "RUN_ID_REQUIRED",
+      "RUN_NOT_BOUND",
+      "RUN_SUPERSEDED",
+      "ARTIFACT_OTHER_RUN",
+      "OUTPUT_IS_INPUT",
+      "RUN_FINISHED"
+    ],
+    "cp_producers": [
+      "RUN_ID_REQUIRED",
+      "NO_ASK_FOUNDER_DECLINED",
+      "OUTPUT_IS_INPUT",
+      "RUN_NOT_BOUND",
+      "RUN_SUPERSEDED",
+      "ARTIFACT_OTHER_RUN"
+    ],
+    "ct_producers": [
+      "RUN_ID_REQUIRED",
+      "RUN_NOT_BOUND",
+      "OUTPUT_IS_INPUT",
+      "RUN_SUPERSEDED",
+      "ARTIFACT_OTHER_RUN"
+    ],
+    "deliverables": [
+      "RUN_NOT_COMPLETE"
+    ],
+    "dr_producers": [
+      "OUTPUT_IS_INPUT",
+      "RUN_ID_REQUIRED",
+      "RUN_NOT_BOUND",
+      "RUN_SUPERSEDED",
+      "ARTIFACT_OTHER_RUN",
+      "SLIDE_REVIEWS_MISSING",
+      "SLIDE_REVIEWS_NOT_READ",
+      "DECK_TEXT_UNREADABLE",
+      "DECK_TEXT_INVALID",
+      "DECK_TEXT_OTHER_RUN",
+      "DECK_NOT_FOUND",
+      "OUTPUT_NOT_DIR",
+      "LEDGER_UNREADABLE",
+      "RECONCILIATION_UNREADABLE",
+      "OCR_NOT_RUN",
+      "OCR_INCOMPLETE",
+      "OCR_OTHER_RUN",
+      "OCR_CHECK_MISSING",
+      "OCR_CHECK_OTHER_RUN",
+      "OCR_CHECK_STALE",
+      "OCR_CHECK_WRONG_DECK"
+    ],
+    "fail": [
+      "RUN_WAITING"
+    ],
+    "finish": [
+      "FINISH_REFUSED",
+      "MODE_MISMATCH",
+      "MODE_NOT_OFFERED"
+    ],
+    "fmr_producers": [
+      "RUN_ID_REQUIRED",
+      "OUTPUT_IS_INPUT",
+      "RUN_NOT_BOUND",
+      "RUN_SUPERSEDED",
+      "ARTIFACT_OTHER_RUN",
+      "RUN_FINISHED"
+    ],
+    "founder_context": [
+      "CONTEXT_NOT_FOUND",
+      "OUTPUT_IS_INPUT",
+      "HOST_CONTEXT_NOT_FOUNDER_CONTEXT"
+    ],
+    "html_writers": [
+      "RUN_ID_MISMATCH",
+      "OUTPUT_IS_INPUT",
+      "RUN_NOT_BOUND",
+      "RUN_SUPERSEDED",
+      "ARTIFACT_OTHER_RUN"
+    ],
+    "ic_producers": [
+      "RUN_ID_REQUIRED",
+      "FUND_PROFILE_NAMES_PEOPLE",
+      "PARTNER_ARTIFACTS_STALE",
+      "HANDOFF_NOT_REDISPATCHED",
+      "OUTPUT_IS_INPUT",
+      "RUN_NOT_BOUND",
+      "RUN_SUPERSEDED",
+      "ARTIFACT_OTHER_RUN",
+      "HOST_PROFILE_NEEDS_RUN",
+      "HOST_PROFILE_REQUIRED",
+      "FUND_FIELD_TOO_LONG",
+      "FUND_FIELD_INVALID_CHARS",
+      "FUND_PROFILE_SOURCE_MISMATCH",
+      "HOST_CONTEXT_NOT_SUPPLIED",
+      "HOST_CONTEXT_MISSING",
+      "PROFILE_UNREADABLE"
+    ],
+    "insert_coaching": [
+      "OUTPUT_IS_INPUT",
+      "RUN_ID_REQUIRED",
+      "RUN_NOT_BOUND",
+      "RUN_ID_MISMATCH",
+      "RUN_SUPERSEDED"
+    ],
+    "ms_producers": [
+      "RUN_ID_REQUIRED",
+      "PERIOD_NOT_WRITTEN",
+      "NO_ASK_FOUNDER_DECLINED",
+      "OUTPUT_IS_INPUT",
+      "RUN_NOT_BOUND",
+      "RUN_SUPERSEDED",
+      "ARTIFACT_OTHER_RUN",
+      "RUN_FINISHED"
+    ],
+    "ms_sizing_redo": [
+      "SIZING_REDO_NO_SIZING",
+      "SIZING_REDO_NOT_FLAGGED",
+      "SIZING_REDO_TOO_LATE",
+      "SIZING_REDO_NO_FIRST_BUILD",
+      "SIZING_REDO_SPENT",
+      "SIZING_REDO_SUSPECT_CHANGED",
+      "SIZING_REDO_PENDING"
+    ],
+    "notices": [
+      "PRE_ANSWER_IGNORED",
+      "PRE_ANSWER_INVALID",
+      "PRE_ANSWER_NOT_APPLIED",
+      "SUPERSEDE_NOT_RECORDED",
+      "HOST_CONTEXT_ITEMS_DROPPED"
+    ],
+    "start_payload": [],
+    "usage": [
+      "USAGE"
+    ]
+  },
+  "default_reasons": [
+    "stated_in_request",
+    "derived_from_materials",
+    "inferred",
+    "asked_not_to_be_asked",
+    "stage_stated_and_detected_agree",
+    "no_signal_marked_to_confirm",
+    "producer_default_disclosed",
+    "start_fresh_by_default",
+    "asked_unanswered"
+  ],
+  "deliverables_statuses": [
+    "pending",
+    "final",
+    "superseded"
+  ],
+  "exit_codes": {
+    "check_would_wait": 4,
+    "not_owed": 11,
+    "ok": 0,
+    "rejected": 1,
+    "usage_or_unreachable": 2,
+    "waiting": 10,
+    "waiting_no_ask": 12
+  },
+  "form_reply_enabled": false,
+  "gate_states": [
+    "open",
+    "answered",
+    "not_owed",
+    "not_reached"
+  ],
+  "gates": {
+    "cp_consolidation_merge": {
+      "asked_check": "none",
+      "id": "cp_consolidation_merge",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "keep_separate",
+      "options": [
+        {
+          "hidden": false,
+          "id": "combine",
+          "label": "Combine them",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "keep_separate",
+          "label": "Keep them separate",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "My research also found that [A] and [B] are now one company as of [date], per [source] — want me to combine them?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "4"
+    },
+    "cp_gate1_landscape": {
+      "asked_check": "none",
+      "id": "cp_gate1_landscape",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "no_changes",
+      "options": [
+        {
+          "hidden": false,
+          "id": "no_changes",
+          "label": "No changes — looks good as drafted",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "missing",
+          "label": "Missing competitors",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": true,
+          "terminal": false
+        },
+        {
+          "hidden": false,
+          "id": "remove",
+          "label": "Remove some",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": true,
+          "terminal": false
+        },
+        {
+          "hidden": false,
+          "id": "change_axes",
+          "label": "Change axes",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": true,
+          "terminal": false
+        }
+      ],
+      "question": "Found <N> competitors (I'd challenge: <names>) (stronger than drafted: <upgraded names>) (you may be missing: <recall names>) — does this set look right?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "gate1"
+    },
+    "cp_gate2_axes": {
+      "asked_check": "none",
+      "id": "cp_gate2_axes",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "no_changes",
+      "options": [
+        {
+          "hidden": false,
+          "id": "no_changes",
+          "label": "No changes — proceed to scoring",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "change_axes",
+          "label": "Change axes",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "adjust_set",
+          "label": "Adjust competitor set",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "change_scoring_basis",
+          "label": "Change scoring basis",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "I'll plot competitors on <axis-X> × <axis-Y> — do these axes look right?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "gate2"
+    },
+    "cp_gate3_position": {
+      "asked_check": "none",
+      "id": "cp_gate3_position",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "no_changes",
+      "options": [
+        {
+          "hidden": false,
+          "id": "no_changes",
+          "label": "No changes — keep the scoring",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "rescore_founder_facts",
+          "label": "Re-score with founder facts",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "change_scoring_basis",
+          "label": "Change scoring basis",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "show_both",
+          "label": "Show both positions",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "The scored position <plain-language description of the trigger> — keep it, dig deeper, or reconsider how it's scored?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "gate3"
+    },
+    "cp_merge_pick": {
+      "asked_check": "none",
+      "id": "cp_merge_pick",
+      "instances": null,
+      "kind": "script_built",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [],
+      "question": "Which two should I merge to free a slot?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "4"
+    },
+    "cp_product_availability": {
+      "asked_check": "none",
+      "id": "cp_product_availability",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "not_sure",
+      "options": [
+        {
+          "hidden": false,
+          "id": "shipping",
+          "label": "Yes, it is shipping",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "pilot",
+          "label": "Pilot or private beta",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "poc",
+          "label": "A working prototype",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "concept",
+          "label": "Not built yet",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": true,
+          "id": "not_sure",
+          "label": "Not sure",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Can people use the product today?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "2"
+    },
+    "cp_product_profile": {
+      "asked_check": "none",
+      "id": "cp_product_profile",
+      "instances": {
+        "static": [
+          "product",
+          "customers",
+          "differentiation"
+        ]
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "use_derived",
+          "label": "Use \"<derived>\"",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "describe_in_chat",
+          "label": "I'll describe it in chat",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        }
+      ],
+      "question": {
+        "customers": "Who are the target customers?",
+        "differentiation": "What do you believe differentiates you?",
+        "product": "What does the product do?"
+      },
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "2"
+    },
+    "cp_research_additions": {
+      "asked_check": "none",
+      "id": "cp_research_additions",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "skip",
+      "options": [
+        {
+          "hidden": false,
+          "id": "include_all",
+          "label": "Include all",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "include_top",
+          "label": "Include top <slots>",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "include_some",
+          "label": "Include some",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "skip",
+          "label": "No changes — skip these",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "free_slot_by_merging",
+          "label": "Free a slot by merging",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Found <N> more competitors during research — include any?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "4"
+    },
+    "cp_research_pick": {
+      "asked_check": "none",
+      "id": "cp_research_pick",
+      "instances": null,
+      "kind": "script_built",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": true,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "none_of_these",
+          "label": "None of these",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which ones should I include?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "4"
+    },
+    "cp_scoring_basis": {
+      "asked_check": "none",
+      "id": "cp_scoring_basis",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "shipped",
+          "label": "Shipped",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "roadmap_12mo",
+          "label": "12-month roadmap",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "mixed",
+          "label": "Mixed",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which basis should the scoring use?",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "gate2"
+    },
+    "cp_upload_path": {
+      "asked_check": "none",
+      "id": "cp_upload_path",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "provide",
+          "label": "I'll give the path",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "review_without_documents",
+          "label": "Review without the documents",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Where are the documents you shared? The review reads them first.",
+      "reads_in": [],
+      "skill": "competitive-positioning",
+      "step": "6.5"
+    },
+    "ct_cap_base_confirmation": {
+      "asked_check": "none",
+      "id": "ct_cap_base_confirmation",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": true,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "confirmed",
+          "label": "Confirmed",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "different",
+          "label": "Different — I'll correct it in chat",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": true,
+          "terminal": false
+        }
+      ],
+      "question": "Please confirm [Company]'s cap-table base — I'll use exactly these numbers for all the math:",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "4"
+    },
+    "ct_docx_tracked_changes": {
+      "asked_check": "none",
+      "id": "ct_docx_tracked_changes",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "fast_assess",
+        "concise",
+        "extraction_only"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "upload_clean",
+          "label": "Upload the clean / final executed version",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "proceed_accepted",
+          "label": "Proceed on the accepted (final-proposed) terms — I understand it's a draft",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "This document has tracked changes — it's a redline / unsigned draft, not a final executed version. How should I proceed?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_engagement_mode": {
+      "asked_check": "none",
+      "id": "ct_engagement_mode",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "concise"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "standard",
+          "label": "Standard cap-table modeling",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "flip_focused",
+          "label": "Flip-focused (Israeli → Delaware)",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Is this a flip-focused engagement (Israeli → Delaware), or a standard cap-table modeling engagement?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "2"
+    },
+    "ct_existing_review": {
+      "asked_check": "none",
+      "id": "ct_existing_review",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "start_fresh",
+      "options": [
+        {
+          "hidden": false,
+          "id": "use_existing",
+          "label": "Use existing review",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "start_fresh",
+          "label": "Start fresh",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "I found an existing cap-table review for [Company]. Use it, or start fresh?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "0"
+    },
+    "ct_extraction_confirmation": {
+      "asked_check": "none",
+      "id": "ct_extraction_confirmation",
+      "instances": {
+        "static": [
+          "flagged_fields",
+          "unverifiable_doc",
+          "ambiguities",
+          "aoa_fields"
+        ]
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "extraction_only"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "values_ok",
+          "label": "Confirmed as extracted",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "has_corrections",
+          "label": "I have corrections",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": true,
+          "terminal": false
+        }
+      ],
+      "question": "Do these extracted values look right?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_founder_fact": {
+      "asked_check": "none",
+      "id": "ct_founder_fact",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "fast_assess",
+        "concise",
+        "extraction_only"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "stated",
+          "label": "<the stated value>",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "not_sure",
+          "label": "Not sure",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "What is the value of <field>?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_iia_grants": {
+      "asked_check": "none",
+      "id": "ct_iia_grants",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "fast_assess",
+        "concise"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "none",
+          "label": "No IIA grants",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "yes",
+          "label": "Yes, has IIA grants",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "not_sure",
+          "label": "Not sure",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Has [Company] received any IIA (Israel Innovation Authority / OCS) grants?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "2"
+    },
+    "ct_jurisdiction": {
+      "asked_check": "none",
+      "id": "ct_jurisdiction",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "fast_assess",
+        "concise"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "israeli",
+          "label": "Israeli company",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "delaware",
+          "label": "Delaware (already flipped)",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "mid_flip",
+          "label": "Mid-flip",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "delaware_with_israeli_sub",
+          "label": "Delaware with Israeli subsidiary",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "What is [Company]'s jurisdiction structure?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "2"
+    },
+    "ct_lane1_counsel_review": {
+      "asked_check": "none",
+      "id": "ct_lane1_counsel_review",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "extraction_only"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "stated",
+          "label": "<the stated value>",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "not_sure",
+          "label": "Not sure",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "This term needs your confirmation before it is used. What does the document say?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_lane2_column_mapping": {
+      "asked_check": "none",
+      "id": "ct_lane2_column_mapping",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "stated",
+          "label": "<the stated column>",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "not_sure",
+          "label": "Not sure",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which column holds this field in your export?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_lane3_blocker": {
+      "asked_check": "none",
+      "id": "ct_lane3_blocker",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "script_built",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "stated",
+          "label": "<the stated value>",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        }
+      ],
+      "question": "What is the value of <field> for this block of the spreadsheet?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_no_cap_base_fork": {
+      "asked_check": "none",
+      "id": "ct_no_cap_base_fork",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": true,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "provide_cap_base",
+          "label": "Provide the cap base — full review",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "terms_only",
+          "label": "Instrument terms only",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "No cap base found in your document(s). How should I proceed?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "2"
+    },
+    "ct_note_cap_denominator": {
+      "asked_check": "none",
+      "id": "ct_note_cap_denominator",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "fully_diluted_pre",
+          "label": "Fully-diluted pre-financing (common + options + as-converted SAFEs/notes, before new money)",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "issued_outstanding",
+          "label": "Issued-and-outstanding only (common + issued options, no unallocated pool)",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "check_note_text",
+          "label": "I'd need to check the note text",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "What does the note's 'Company Capitalization' clause define as the conversion denominator?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_note_interest_converts": {
+      "asked_check": "none",
+      "id": "ct_note_interest_converts",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "yes",
+      "options": [
+        {
+          "hidden": false,
+          "id": "yes",
+          "label": "Yes — interest converts too",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "no",
+          "label": "No — interest is paid in cash / forgiven",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Does accrued interest on the note convert into shares along with principal?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_note_interest_type": {
+      "asked_check": "none",
+      "id": "ct_note_interest_type",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "fixed_numeric",
+      "options": [
+        {
+          "hidden": false,
+          "id": "fixed_numeric",
+          "label": "Fixed rate (a stated numeric %)",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "fixed_numeric_simple",
+          "label": "Fixed rate, simple interest only",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "statutory_ita_section_3j",
+          "label": "Israeli statutory rate (ITA §3(j))",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "none",
+          "label": "No interest",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "What kind of interest does the note carry?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_note_maturity_default": {
+      "asked_check": "none",
+      "id": "ct_note_maturity_default",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "convert_at_cap",
+      "options": [
+        {
+          "hidden": false,
+          "id": "convert_at_cap",
+          "label": "Convert at cap",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "repay",
+          "label": "Repay principal",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "extend",
+          "label": "Extend maturity",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "counsel",
+          "label": "Counsel review / unclear",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "If the note reaches maturity before a qualified financing, what happens?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_note_qualified_threshold": {
+      "asked_check": "none",
+      "id": "ct_note_qualified_threshold",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "same_as_round",
+      "options": [
+        {
+          "hidden": false,
+          "id": "same_as_round",
+          "label": "Same as this round's total new money",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "different_amount",
+          "label": "A different specific amount — I'll state it",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "check_note_text",
+          "label": "I'd need to check the note text",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "What dollar amount triggers the note's automatic conversion (its 'qualified financing' threshold)?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_option_pool": {
+      "asked_check": "none",
+      "id": "ct_option_pool",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "no_pool",
+          "label": "No option pool",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "provide",
+          "label": "Yes — I'll provide authorized / issued / unallocated",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        }
+      ],
+      "question": "Does the company have an employee option pool?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "4"
+    },
+    "ct_pool_basis": {
+      "asked_check": "none",
+      "id": "ct_pool_basis",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "fast_assess"
+      ],
+      "multi": false,
+      "no_ask_default": "pre_money",
+      "options": [
+        {
+          "hidden": false,
+          "id": "post_money",
+          "label": "The pool available for new grants after the round",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "post_money_increase",
+          "label": "Only the new options added in this round",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "pre_money",
+          "label": "Measured against the share count before the round",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "counsel",
+          "label": "Something else / not sure — ask counsel",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "What does your pool target percentage measure?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "5"
+    },
+    "ct_pool_basis_remedy": {
+      "asked_check": "none",
+      "id": "ct_pool_basis_remedy",
+      "instances": {
+        "static": [
+          "custom",
+          "excluding"
+        ]
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "fast_assess"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": {
+        "custom": [
+          {
+            "hidden": false,
+            "id": "state_measure",
+            "label": "I'll state the measure",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": true,
+            "terminal": true
+          }
+        ],
+        "excluding": [
+          {
+            "hidden": false,
+            "id": "show_post_money",
+            "label": "Show it on the plain post-money basis",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "keep_refused",
+            "label": "Leave the pool unmodelled",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          }
+        ]
+      },
+      "question": {
+        "custom": "Which computed measure does your document's pool basis match?",
+        "excluding": "Your pool basis excludes converting securities, which is not modelled. How should I proceed?"
+      },
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "5"
+    },
+    "ct_pool_topup_intent": {
+      "asked_check": "none",
+      "id": "ct_pool_topup_intent",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "fast_assess"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "none",
+          "label": "No top-up planned",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "top_up_10",
+          "label": "Top up to 10%",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "top_up_15",
+          "label": "Top up to 15%",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "not_sure",
+          "label": "Not sure yet",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Are you planning to top up your option pool as part of this round?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "5"
+    },
+    "ct_rule_lookup_fact": {
+      "asked_check": "none",
+      "id": "ct_rule_lookup_fact",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "rule_lookup"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "provide",
+          "label": "I'll provide it",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "unknown",
+          "label": "I don't know",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "I need one fact to answer this. Can you provide it?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "5-lookup"
+    },
+    "ct_s102_grant_route": {
+      "asked_check": "none",
+      "id": "ct_s102_grant_route",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "proceed_without",
+      "options": [
+        {
+          "hidden": false,
+          "id": "share",
+          "label": "Yes — I'll share plan type + grant date per holder",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "partial",
+          "label": "Some, not all — I'll share what I have",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "proceed_without",
+          "label": "Don't have this — proceed without §102 detail",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "I need per-grant tax-route data to model §102 exposure on the flip — do you have plan type and grant date for each holder's options?",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "5"
+    },
+    "ct_safe_terms": {
+      "asked_check": "none",
+      "id": "ct_safe_terms",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "share_terms",
+          "label": "Yes — I'll share the terms in chat",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "uncapped_mfn",
+          "label": "Uncapped MFN SAFEs",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "dont_have",
+          "label": "Don't have the terms handy",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Do you know the valuation cap and/or discount on the SAFEs? The spreadsheet shows amounts but not the terms.",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "3"
+    },
+    "ct_scenario_selection": {
+      "asked_check": "none",
+      "id": "ct_scenario_selection",
+      "instances": null,
+      "kind": "script_built",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": true,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "cap_implied_safe",
+          "label": "Cap-implied SAFE snapshot",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "priced_round",
+          "label": "Series A priced round",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "note_conversion",
+          "label": "Convertible note conversion at financing",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "flip",
+          "label": "Israeli ↔ Delaware flip",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which scenarios should I model? (select all that apply)",
+      "reads_in": [],
+      "skill": "cap-table",
+      "step": "5"
+    },
+    "ctx_basics": {
+      "asked_check": "none",
+      "id": "ctx_basics",
+      "instances": {
+        "static": [
+          "company_name",
+          "stage",
+          "sector",
+          "geography"
+        ]
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "quick_check",
+        "fast_assess",
+        "concise",
+        "extraction_only"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": {
+        "company_name": [
+          {
+            "hidden": false,
+            "id": "use_derived",
+            "label": "Use \"<name>\" — as it appeared in the conversation / on the deck",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": true,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "different",
+            "label": "A different name — I'll state it",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": true,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "working_title",
+            "label": "No name yet — use a working title I can rename later",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "use_model_file",
+            "label": "Use what the model file states",
+            "only_skills": [
+              "financial-model-review"
+            ],
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          }
+        ],
+        "geography": [
+          {
+            "hidden": false,
+            "id": "use_derived",
+            "label": "Use \"<geography>\" — as derived from the materials",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": true,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "different",
+            "label": "A different location — I'll state it",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": true,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "not_sure",
+            "label": "Not sure",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          }
+        ],
+        "sector": [
+          {
+            "hidden": false,
+            "id": "use_derived",
+            "label": "Use \"<sector>\" — as derived from the materials",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": true,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "different",
+            "label": "A different sector — I'll state it",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": true,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "not_sure",
+            "label": "Not sure",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          }
+        ],
+        "stage": [
+          {
+            "hidden": false,
+            "id": "pre_seed",
+            "label": "Pre-seed",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "seed",
+            "label": "Seed",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "series_a",
+            "label": "Series A",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          },
+          {
+            "hidden": false,
+            "id": "series_b_plus",
+            "label": "Series B+",
+            "only_skills": null,
+            "pre_answerable": true,
+            "takes_value": false,
+            "terminal": true
+          }
+        ]
+      },
+      "question": {
+        "company_name": "What's the company's name?",
+        "geography": "Where is [Company] based?",
+        "sector": "What sector best describes [Company]?",
+        "stage": "What stage is [Company] at?"
+      },
+      "reads_in": [],
+      "skill": "shared",
+      "step": "1"
+    },
+    "ctx_select_company": {
+      "asked_check": "none",
+      "id": "ctx_select_company",
+      "instances": null,
+      "kind": "script_built",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "quick_check",
+        "fast_assess",
+        "concise",
+        "extraction_only"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "different_company",
+          "label": "A different company",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which company is this for?",
+      "reads_in": [],
+      "skill": "shared",
+      "step": "1"
+    },
+    "ctx_stage_detail": {
+      "asked_check": "none",
+      "id": "ctx_stage_detail",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "quick_check",
+        "fast_assess",
+        "concise",
+        "extraction_only"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "series_b",
+          "label": "Series B",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "series_c",
+          "label": "Series C",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "series_d",
+          "label": "Series D",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "later",
+          "label": "Later",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which stage exactly?",
+      "reads_in": [],
+      "skill": "shared",
+      "step": "1"
+    },
+    "dr_input_request": {
+      "asked_check": "none",
+      "id": "dr_input_request",
+      "instances": {
+        "static": [
+          "wrong_file_type",
+          "gated_link",
+          "no_uploads_mount",
+          "pdf_unreadable",
+          "copy_failed"
+        ]
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "provide",
+          "label": "I'll provide it",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "stop",
+          "label": "Stop the review",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": {
+        "copy_failed": "The deck could not be opened here. Can you send it again?",
+        "gated_link": "That link asks for a login. Can you send a PDF export or the slides as text?",
+        "no_uploads_mount": "I can't see an attached deck. Can you attach it or give its path?",
+        "pdf_unreadable": "This PDF could not be read. Can you send another export?",
+        "wrong_file_type": "This file could not be read as a deck. Can you send it again?"
+      },
+      "reads_in": [],
+      "skill": "deck-review",
+      "step": "2"
+    },
+    "dr_primary_deck": {
+      "asked_check": "none",
+      "id": "dr_primary_deck",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "named",
+          "label": "This file is the primary deck",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "none_of_these",
+          "label": "None of these",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which file is the primary deck?",
+      "reads_in": [],
+      "skill": "deck-review",
+      "step": "2"
+    },
+    "fmr_cash_basics": {
+      "asked_check": "none",
+      "id": "fmr_cash_basics",
+      "instances": {
+        "static": [
+          "current_balance",
+          "balance_date",
+          "monthly_burn"
+        ]
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "not_stated",
+      "options": [
+        {
+          "hidden": false,
+          "id": "stated",
+          "label": "<the stated value>",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "not_stated",
+          "label": "Not stated — proceed and flag to confirm",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": {
+        "balance_date": "What date is that balance from?",
+        "current_balance": "What is the current cash balance?",
+        "monthly_burn": "What is the monthly burn rate?"
+      },
+      "reads_in": [],
+      "skill": "financial-model-review",
+      "step": "1"
+    },
+    "fmr_cash_followup": {
+      "asked_check": "none",
+      "id": "fmr_cash_followup",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "provided",
+          "label": "Cash balance provided",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "How much cash is in the bank now, and as of which date?",
+      "reads_in": [],
+      "skill": "financial-model-review",
+      "step": "12"
+    },
+    "fmr_extracted_values": {
+      "asked_check": "since_invocation",
+      "id": "fmr_extracted_values",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "proceed_unreviewed",
+      "options": [
+        {
+          "hidden": false,
+          "id": "values_ok",
+          "label": "Looks right, proceed",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "has_corrections",
+          "label": "I have corrections",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": true,
+          "terminal": false
+        },
+        {
+          "hidden": false,
+          "id": "proceed_unreviewed",
+          "label": "Proceed without reviewing the extracted values",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": true,
+          "id": "corrections_applied",
+          "label": "Corrections applied, proceed",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Do the extracted values look right?",
+      "reads_in": [],
+      "skill": "financial-model-review",
+      "step": "3.6"
+    },
+    "host_context": {
+      "asked_check": "none",
+      "id": "host_context",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full",
+        "quick_check",
+        "fast_assess",
+        "concise",
+        "extraction_only"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": true,
+          "id": "supplied",
+          "label": "Context supplied with the request",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        }
+      ],
+      "question": "Is there context about the company supplied with the request?",
+      "reads_in": [
+        "ic-sim"
+      ],
+      "skill": "shared",
+      "step": "1"
+    },
+    "ic_decline_confirmation": {
+      "asked_check": "since_invocation",
+      "id": "ic_decline_confirmation",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "finish",
+      "options": [
+        {
+          "hidden": false,
+          "id": "finish",
+          "label": "Yes, finish the write-up",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "hold_off",
+          "label": "Hold off — let me add more context first",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": false,
+          "terminal": false
+        }
+      ],
+      "question": "The scored result comes out to a Decline — want me to go ahead and finish the full write-up?",
+      "reads_in": [],
+      "skill": "ic-sim",
+      "step": "8.5"
+    },
+    "ic_fund_mode": {
+      "asked_check": "none",
+      "id": "ic_fund_mode",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "generic",
+      "options": [
+        {
+          "hidden": false,
+          "id": "generic",
+          "label": "Generic fund",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "specific",
+          "label": "A specific fund — I'll name it",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": true,
+          "id": "host_profile",
+          "label": "A fund profile supplied with the request",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        }
+      ],
+      "question": "Should I simulate a generic fund, or research a real one?",
+      "reads_in": [],
+      "skill": "ic-sim",
+      "step": "1"
+    },
+    "ic_mode": {
+      "asked_check": "none",
+      "id": "ic_mode",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "auto_pilot",
+      "options": [
+        {
+          "hidden": false,
+          "id": "interactive",
+          "label": "Interactive",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "auto_pilot",
+          "label": "Auto-pilot",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which mode should I run?",
+      "reads_in": [],
+      "skill": "ic-sim",
+      "step": "1"
+    },
+    "ms_correct_data": {
+      "asked_check": "none",
+      "id": "ms_correct_data",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "set",
+          "label": "<input>: <current value>",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "something_else",
+          "label": "Something else — I'll say which in chat",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which value is wrong or missing?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "3"
+    },
+    "ms_fx_rate": {
+      "asked_check": "none",
+      "id": "ms_fx_rate",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "give_rate",
+          "label": "I'll give the rate",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "size_in_source_currency",
+          "label": "Size it in the source currency",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "What exchange rate should the sizing use, and from what source?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "3"
+    },
+    "ms_input_period": {
+      "asked_check": "none",
+      "id": "ms_input_period",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "per_month",
+          "label": "Per month",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "per_quarter",
+          "label": "Per quarter",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "per_year",
+          "label": "Per year",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Is this figure per month, per quarter or per year?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "5"
+    },
+    "ms_methodology": {
+      "asked_check": "since_invocation",
+      "id": "ms_methodology",
+      "instances": null,
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "looks_good",
+      "options": [
+        {
+          "hidden": false,
+          "id": "looks_good",
+          "label": "Looks good",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "change_methodology",
+          "label": "Change methodology",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": false,
+          "terminal": false
+        },
+        {
+          "hidden": false,
+          "id": "correct_data",
+          "label": "Correct or add data",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": false,
+          "terminal": false
+        }
+      ],
+      "question": "I'll size this <top-down / bottom-up / both top-down and bottom-up> — does this approach look right?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "3"
+    },
+    "ms_methodology_change": {
+      "asked_check": "none",
+      "id": "ms_methodology_change",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "top_down",
+          "label": "Top-down",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "bottom_up",
+          "label": "Bottom-up",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "both",
+          "label": "Both top-down and bottom-up",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which approach do you prefer?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "3"
+    },
+    "ms_pct_scale": {
+      "asked_check": "none",
+      "id": "ms_pct_scale",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "templated",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "as_given",
+      "options": [
+        {
+          "hidden": false,
+          "id": "as_given",
+          "label": "As given",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "percent",
+          "label": "That many percent",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Did you mean this value as given, or as that many percent?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "5.5"
+    },
+    "ms_revision": {
+      "asked_check": "none",
+      "id": "ms_revision",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "deliver",
+      "options": [
+        {
+          "hidden": false,
+          "id": "deliver",
+          "label": "Deliver with the challenges shown",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "revise",
+          "label": "Revise the challenged inputs and have it reviewed once more (about 10 minutes)",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Deliver with the challenges shown, or revise?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "6d"
+    },
+    "ms_revision_changes": {
+      "asked_check": "none",
+      "id": "ms_revision_changes",
+      "instances": null,
+      "kind": "script_built",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": true,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "none_of_these",
+          "label": "None of these",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Which changes should I make?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "6d"
+    },
+    "ms_two_figures": {
+      "asked_check": "current_prompt",
+      "id": "ms_two_figures",
+      "instances": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.+-]{0,127}$"
+      },
+      "kind": "script_built",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": "typed",
+      "options": [
+        {
+          "hidden": false,
+          "id": "typed",
+          "label": "The figure you typed",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Your materials state more than one figure for this input. Which one should the sizing use?",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "3"
+    },
+    "ms_upload_path": {
+      "asked_check": "none",
+      "id": "ms_upload_path",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "provide",
+          "label": "I'll give the path",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": true,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "review_without_documents",
+          "label": "Review without the documents",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Where are the documents you shared? The review reads them first.",
+      "reads_in": [],
+      "skill": "market-sizing",
+      "step": "6c"
+    },
+    "out_of_scope_choice": {
+      "asked_check": "none",
+      "id": "out_of_scope_choice",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "stop_review",
+          "label": "Stop review",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "different_stage",
+          "label": "Different stage",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": false,
+          "terminal": false
+        },
+        {
+          "hidden": false,
+          "id": "proceed_anyway",
+          "label": "Proceed anyway (best-effort)",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "This looks out of scope. What should I do?",
+      "reads_in": [],
+      "skill": "deck-review",
+      "step": "3"
+    },
+    "stage_choice": {
+      "asked_check": "none",
+      "id": "stage_choice",
+      "instances": null,
+      "kind": "script_built",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [],
+      "question": "Which stage is this deck?",
+      "reads_in": [],
+      "skill": "deck-review",
+      "step": "3"
+    },
+    "stage_confirmation": {
+      "asked_check": "none",
+      "id": "stage_confirmation",
+      "instances": null,
+      "kind": "fixed",
+      "mandatory": false,
+      "modes": [
+        "full"
+      ],
+      "multi": false,
+      "no_ask_default": null,
+      "options": [
+        {
+          "hidden": false,
+          "id": "looks_right",
+          "label": "Looks right",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        },
+        {
+          "hidden": false,
+          "id": "different_stage",
+          "label": "Different stage",
+          "only_skills": null,
+          "pre_answerable": false,
+          "takes_value": false,
+          "terminal": false
+        },
+        {
+          "hidden": false,
+          "id": "not_sure_proceed",
+          "label": "Not sure — proceed anyway",
+          "only_skills": null,
+          "pre_answerable": true,
+          "takes_value": false,
+          "terminal": true
+        }
+      ],
+      "question": "Does this stage detection look right?",
+      "reads_in": [],
+      "skill": "deck-review",
+      "step": "3"
+    }
+  },
+  "last_error_codes": [
+    "GATE_INVALID",
+    "GATE_OTHER_RUN",
+    "PROFILE_MISMATCH",
+    "GATE_UNRESOLVED",
+    "COACHING_BLOCKED"
+  ],
+  "notes": [
+    "`complete` means the markdown and JSON reports are final; HTML pages may appear in `deliverables` after `complete`, and an HTML file not listed there is not this run's.",
+    "`complete` with `deliverables_status: pending` after the skill has returned means no more pages will be listed.",
+    "`deliverables_status: superseded` means a later run of the same skill for the same company has taken over the folder that holds this run's files (`superseded_by` names it), so they may have been replaced or removed; that run may also have stopped before writing anything. Use a listed file only while its `sha256` still matches. The run that most recently took the folder is the one not marked. `status` and `code` are unchanged.",
+    "A resume request repeats every FS_HOST_ line of the original request, plus the answer for the waiting gate.",
+    "Before `bind`, `gates[]` holds the gates already reached plus those common to every mode of the skill; `bind` completes the list for the run's mode.",
+    "`RUN_ID_IN_USE`, `RUN_ID_FINISHED` and `RUN_ID_MALFORMED` are printed only; they never change a run's run_status.json.",
+    "`current.asked_evidence` may also be `ask_user_question`, `plain_chat`, `host_line` or `form` from the plugin's transcript check. It stays null when that check did not run (hooks are optional) or when the step went through on its one retry with no question. It is a measurement of how the question was put, not an attestation that a person answered it.",
+    "`untouched_since_resume` lists the run-dir files no writer rewrote after this invocation began; `touched_since_resume` lists those a writer did, and how. It records file writes measured by script, not steps: which files a correct resume rewrites depends on the skill and the gate (reports, coaching and pages are rewritten every invocation; a corrections resume rewrites inputs.json), and it cannot see work written outside the run dir or work that wrote nothing. `null` means no manifest could be taken, never that nothing ran.",
+    "Exit 10 means a question is owed and its gate is named in `blocked_by_gate`. The status is then `waiting`, except for `GATE_UNRESOLVED`: a question that was opened and never recorded leaves the run `running` with `last_error_code: GATE_UNRESOLVED` (never a question only a request line can answer, which stays `waiting`). Like every `last_error_code` (`GATE_INVALID`, `GATE_OTHER_RUN`, `PROFILE_MISMATCH`, `COACHING_BLOCKED`), it records the last error seen and is cleared only when the run completes. Under `FS_HOST_NO_ASK` the run is `waiting` instead, and the exit is 12.",
+    "`FS_HOST_NO_ASK` (only beside `FS_HOST_RUN_ID`) marks a run that asks nothing: each question takes the answer a request line gives, else its no-ask default where it has one (`DEFAULT_TAKEN:<gate>`, `resolution_basis: host_no_ask`); any other question leaves the run `waiting` and the script exits 12. The run cannot answer a question itself under it, nor record by hand that one does not apply: the recorder refuses (`NO_ASK_ANSWER`, `NO_ASK_DEFAULT`, `NO_ASK_NOT_APPLICABLE`; exit 1, nothing written). It may only mark a company's name, sector or geography as unknown, start a cap-table review fresh rather than reuse an earlier one, take a cap-table producer's disclosed default for a note or pool term, and record `cp_product_availability` not applicable where it says the materials state it, in place of that question's no-ask default (not when the request named it in `FS_HOST_WAIT`); each of these is recorded with `resolution_basis: model_no_ask`. The availability record is the run's own statement, not checked against the materials; the product profile's value then decides whether today's position on the map is ranked, and `disclosures` lists it as `MATERIALS_STATED:cp_product_availability`. A competitive-positioning product question is taken from the materials only where an `FS_HOST_DERIVE` line names it. An outside review cannot be recorded as declined by the founder under it: competitive-positioning's skip recorder and both market-sizing's and competitive-positioning's compose refuse it (exit 1, nothing written, `code: NO_ASK_FOUNDER_DECLINED` at the top of the printed JSON and under `validation`), so a review may be skipped only for a reason that is not a person's choice. The flag stays set for every later resume of the run, and `run_status.json` carries `no_ask`. A no-ask default is replaced by an answer line a later resume sends.",
+    "`open` prints `\"applied\": \"pre_answer\"` for a question the request resolved, whether by an answer line or by a no-ask default; `applied_by` says which and `applied_answers` gives the answer.",
+    "`FS_HOST_WAIT <gate>` (only with `FS_HOST_NO_ASK`) stops the run `waiting` at that question even though it has a default; an answer line for the same question wins. It is refused on a question asked once per item found at run time.",
+    "`FS_HOST_DERIVE <gate>` (only with `FS_HOST_NO_ASK`) lets the run take that answer from the materials and say where it found it: the answer is listed as `DERIVED:<gate>` with its value and source in `gates[].current`. It covers the company's name, sector and geography and competitive-positioning's product questions; never the stage. The source is the run's own statement; it is not checked against the materials. A later resume's answer line replaces a derived answer, except a company basic once the company's context has been written.",
+    "Under `FS_HOST_NO_ASK` a question asking for a file or a path waits with `INPUT_NEEDED`; a run stopped by a failure it cannot recover from is `refused` with a code naming it (`HANDOFF_FAILED`, `PRODUCER_FAILED`, `COACHING_FAILED`, `CONTEXT_FAILED`, `INPUT_UNREADABLE`, `INPUT_REJECTED`), never left `running`. `REQUEST_DECLINED` means the request's own answer line asked to stop; `FOUNDER_DECLINED` means a person chose it.",
+    "A request line the run never used (its question was not reached or no longer applied, its mode does not ask it, it was already answered, or an FS_HOST_WAIT / FS_HOST_DERIVE line found nothing to act on) is listed in `notices` as `PRE_ANSWER_IGNORED` with a `reason`, at the latest once the run is `complete` or `refused`.",
+    "`run_dir_shell` is null until the run is bound at the end of its first step, so a run waiting there has none. `run_status_path_host` is set only on Cowork on your computer once the outputs folder's path is known; elsewhere read `<artifacts root>/runs/<id>/run_status.json`.",
+    "`disclosures` lists `DEFAULT_TAKEN:<gate>` for an answer recorded as a default, `PRE_ANSWERED:<gate>` for one applied from a request line instead of being asked, and `MATERIALS_STATED:<gate>` for a question the run, under `FS_HOST_NO_ASK`, recorded not applicable because it says the materials answer it. `PRE_ANSWERED:out_of_scope_choice` means the request chose to review a deck outside the skill's stage scope, best-effort; the report and page tell the founder so.",
+    "`disclosures` also lists `EXTRACTION_UNREVIEWED` when financial-model-review's extracted values went on without being reviewed, and `CORRECTIONS_SOURCE:<origin>` (`external`, `upload` or `chat`) when corrections to them were applied, naming who supplied them.",
+    "A `complete` financial-model-review run returns to `running`, with `revision` + 1 and `handed_over_at`, `deliverables`, `deliverables_status` and `coaching` cleared, when the founder answers the cash follow-up, or gives a newer cash balance or its date after delivery (`invocations[]` gains a `reopen` entry naming `fmr_cash_followup`); it completes again at the next coaching insert. Once per review, in the conversation that delivered it, on a run not under `FS_HOST_NO_ASK`, from the run's own folder; a second update is `RUN_FINISHED`, and so is a cash update that gives no finite balance or no `YYYY-MM` date. The recorder's `default` on that follow-up of a `complete` run is `RUN_FINISHED` too once a post-delivery cash call is on record (the founder's reply is the only record it takes; the message says to record it); with none it is `GATE_NOT_OWED`, as before. Where the follow-up already holds compose's own default, the recorder's `default` stays `ANSWER_STANDS`: record the founder's reply with `answer`. The recorder refuses that reopen `RUN_SUPERSEDED` when a later run holds the folder.",
+    "An enforcer never re-opens a finished run's answer: on a `complete` or `refused` run whose confirmed input changed, it refuses `RUN_FINISHED` and writes nothing; a changed figure after `complete` needs a new run, except financial-model-review's cash update above. On a `complete` or `refused` financial-model-review run, compose exits 10 for an unrecorded post-delivery cash reply and otherwise refuses `RUN_FINISHED`. market-sizing's producers, prompt generator and compose refuse `RUN_FINISHED` on any `complete` or `refused` analysis, with or without a changed answer; its page, closing message and a repeated coaching insert still run.",
+    "`ms_two_figures` has one instance per input the founder stated two figures for (`FS_HOST_ANSWER ms_two_figures.arpu=typed`). The bare `FS_HOST_ANSWER ms_two_figures=<option>` answers every instance; a line naming an instance wins for that instance. Its alternatives' ids are keyed on the figure (`alt_<value>[_<period>]`), so only `typed` is known before the run.",
+    "`ctx_select_company` is owed when the artifacts folder holds two or more companies' contexts. With exactly one, it is owed when the request answers it (`<slug>` reads that context, `different_company` starts a new one) or when the request's `ctx_basics.company_name` value names another company (compared word for word, with case, accents, punctuation and a trailing legal form such as Inc or Ltd aside), or when the run's materials name another company (the name a deck or model states, which the skill passes as `founder_context.py read --expect-company <name>`, compared the same way). A request that names no company (a working title, the model file's name, `FS_HOST_DERIVE`) reads the one context unless the materials name another. Under `FS_HOST_NO_ASK` it waits (exit 12) without an answer line. A resume whose corrected name now matches is reported `waiting` by `start` (no answer line for the open question), and its next read closes the question and goes on.",
+    "A question the run no longer owes (its parent was answered otherwise, its condition no longer holds, or the run's mode does not ask it) is closed `not_applicable` by script; if the run owes it again it is re-opened and asked, never read as answered.",
+    "`ic_decline_confirmation` is owed only while this run's scored verdict is a Decline (`pass` or `hard_pass`); a request line for it applies only then. `hold_off` cannot be sent ahead: recorded, it leaves the run `waiting` until `finish` is. A scores file that cannot be read or carries another run's id makes the gate `GATE_UNDECIDABLE` (exit 2) rather than not owed.",
+    "ic-sim refuses `RUN_FINISHED` (exit 1, nothing written) when its fund profile or report is built again for a `complete` run: new materials after delivery are a new simulation, under a new run id.",
+    "competitive-positioning: `open --gate cp_gate1_landscape` prints the question naming every competitor the independent search found that the set lacks, and `context_lines`, one per candidate; when it applies a request line (or the gate is already answered) the same lines are under `context.<gate>`. `missing`, `remove` and `change_axes` leave the question open (asked again after the change) and cannot be sent ahead.",
+    "competitive-positioning's Step 4 additions question offers only the form the open slots allow (all / top <n> / free a slot by merging) and is not owed when nothing can be added; an option of another form is `OPTION_UNLISTED`. `include_top` takes research's first <n>; only `include_some` asks `cp_research_pick`, which records any candidate (comma-joined ids, at most the open slots) though it shows four. `cp_consolidation_merge` has one instance per merger research found (`<slug_a>+<slug_b>`); an answered pair is never offered again. Under `FS_HOST_NO_ASK` each pair takes `keep_separate` (`DEFAULT_TAKEN:cp_consolidation_merge.<slug_a>+<slug_b>`), unless a request line answers that pair.",
+    "A competitive-positioning report composed again after `complete` (the delivery check's fix, or a coordinate the founder disputes) starts a new revision: `running`, `revision` + 1, deliverables and `handed_over_at` cleared, until the coaching is inserted again.",
+    "A cap-table what-if after `complete` (a new scenario or pool, re-run through the scenario solver or the fast assessment) reopens the run the same way. A what-if that asks for something a recorded answer rules out supersedes that answer (`what_if:<reason>`) and the question is asked again (exit 10); on the first revision the same disagreement is `GATE_RECORD_MISMATCH` (exit 1). A fast assessment or concise answer finishes again.",
+    "cap-table's no-cap-base fork ends with `run_status.py finish --mode extraction_only`, allowed on a full run only once `ct_no_cap_base_fork` is answered `terms_only`; finishing closes the questions that mode does not ask. A rule lookup's finish closes Step 1's unanswered questions the same way.",
+    "`ct_cap_base_confirmation` is asked after the documents are read, before the cap state is built. `different` leaves it open until the corrected base is confirmed. A base the freeform mapper built wholly from the founder's spreadsheet is recorded not applicable by that script, bound to that base: any later change to the base asks it again. No field in inputs.json clears it.",
+    "`ct_extraction_confirmation.{flagged_fields,unverifiable_doc,ambiguities}` are decided by extract_instrument.py from the extraction it is about to save and bound to it; `has_corrections` leaves the question open until the corrected extraction is confirmed. `aoa_fields` is opened by the skill for an AoA's batch. A founder's later answer written back into the note never asks it again.",
+    "`ct_lane3_blocker.<BLOCK.FIELD>` pre-answers (`FS_HOST_VALUE ct_lane3_blocker.0.<field>=stated | <value>`) are applied by the freeform emit, and recorded only when the mapper accepts the value; the block index is the detection's own order, so a host cannot know it in advance on a sheet with several blocks of one kind.",
+    "`ct_iia_grants` closes itself (not applicable, by script) once `ct_jurisdiction` is outside Israel. `ct_existing_review` is owed only when the review dir holds another run's report. `ct_founder_fact`, `ct_lane1_counsel_review` and `ct_lane2_column_mapping` take `not_sure`; a founder fact asked again replaces its earlier answer.",
+    "A run dir's current run is the run whose `run_ref.json` there was bound last (`bound_seq`, stamped by every `bind`, a re-bind of the same run included, so a resume that re-binds takes the folder back). In a run dir that carries any ref, a step named with another run's id exits 1 and writes nothing: `RUN_NOT_BOUND` when that run has no ref there (before, a producer of market sizing, financial model review, competitive positioning or IC simulation ran ungated with exit 0), `RUN_SUPERSEDED` when a later run was bound there after it (`current_run` names the run that holds the folder; `superseded_by` is the status-side mirror). A step that reads a run file carrying another run's id exits 1 `ARTIFACT_OTHER_RUN` naming each file (`files`) and the step to re-run (`fix`). A run dir with no ref is unchanged.",
+    "deck-review's Step 5 prompt generator (`dr_dispatch_prompt.py`) also prints `SLIDE_REVIEWS_MISSING` (exit 1) before any CHECKLIST is dispatched, while this run's slide reviews are not written: its `fix` is to run Step 4's pipe, then the generator again, never to dispatch a CHECKLIST whose prompt was not printed. In a run dir that carries any ref it also refuses `ARTIFACT_OTHER_RUN` when a file the grader reads (`slide_reviews.json`, `stage_profile.json`, `deck_inventory.json`, `reconciliation.json`) is another run's.",
+    "An `FS_HOST_VALUE` value (the characters after `\" | \"` to the end of the line, trailing whitespace removed) is at most 32,768 characters (`request_values.value_max_chars`): a longer line is `PRE_ANSWER_INVALID` at `start`, and the recorder refuses a longer `--value` (`VALUE_TOO_LONG`). Send a JSON value on one line with compact separators and every non-ASCII character escaped (`\\uXXXX`): a raw line or paragraph separator splits the line. Copy each line byte for byte.",
+    "A hidden option that only a request line can choose (`ic_fund_mode=host_profile`, `host_context=supplied`) is refused to the recorder's `answer`, `default` and a question form (`REQUEST_ONLY_OPTION`). Its value is checked at Step 1 when the question is opened; a value that cannot be read leaves the question `waiting` with `PRE_ANSWER_MALFORMED`, and the cause is the `reason` of the latest `PRE_ANSWER_NOT_APPLIED` notice for that question (earlier notices stay listed). Correct the line and resume with the same `FS_HOST_RUN_ID`. A question whose every option only a request line can choose (`host_context`) is never put to anyone: while it waits, every step that stops on it (`open`, the step's own script, compose) exits 10 with `request_waiting` (the gate, the `reason`, the stop sentence) and no `needs_input`, and the status reads `waiting` / `PRE_ANSWER_MALFORMED` with that gate as `waiting_on`, whatever else is open. An optional `FS_HOST_NOTE <gate>=<sha256>` (64 lowercase hex, the sha256 of the value as UTF-8) is compared with the value: a mismatch, or a note that is not a sha256, is malformed. Once the question is `answered`, `gates[].current.evidence.sha256` is the sha256 of the value the run took: compare it with your own, and on a mismatch do not use the run.",
+    "`run_status.py check --skill <skill> [--as-of YYYY-MM-DD]` reads a request on stdin exactly as `start` does and writes nothing: exit 0 the request would be accepted, 1 `start` would refuse it (`PRE_ANSWER_INVALID`), 4 (`exit_codes.check_would_wait`) a value it carries would wait at its question, 2 usage. Its `values` give a verdict per line: `applies`, `would_wait` (with `cause`), `not_used_by_skill`, or `not_checked_here` for a check that needs the run (never a failure). `--as-of` stands for the run's start date (default today, UTC). It does not predict whether an option built from the run's own files is offered (`PRE_ANSWER_UNLISTED`): a line with no value check reads `applies`.",
+    "ic-sim's `ic_fund_mode=host_profile` takes a fund profile supplied with the request, as one line of JSON, in place of a researched one (`request_values.ic_fund_profile` lists its keys and caps). `gates[].current.value` is that JSON for `host_profile` and a fund name for `specific`: branch on `answer_id`. Problems found when the profile is built (roles, portfolio row keys, a person's page, check-size numbers) end the run `refused` with `INPUT_REJECTED`; start a new run with a corrected line. `disclosures` then lists `FUND_PROFILE_SUPPLIED`.",
+    "`FS_HOST_REPLY_TOOL <tool_name> <input_key>` names the tool your founder reads replies through, when it is not the model's plain text (for example `FS_HOST_REPLY_TOOL mcp__hostchat__reply text`). Give the name exactly as the model's tool list shows it, and the input field that carries the message's text; exactly two words, the name letters, digits, `_` or `-`, the field an identifier, never a shell, dispatch, question, agent-message or file-delivery tool (anything else is `PRE_ANSWER_INVALID`). Send it in the request's own message: the end-of-turn check reads it there (any message of the session, the last line winning), never from the run's records. It then judges the text sent through that tool after the closing step, and only that, whenever the turn sent any; with no send it judges the plain text as before (so a hand-over written only as plain text still passes, though the founder may not see it). If it sends the model back, it asks for the follow-up through that tool, still at most once per turn; the follow-up itself is logged, not re-checked. Without the line nothing changes. The tool's calls must appear in the session transcript as the main thread's tool calls; a host whose runtime does not record them gains nothing from the line. market-sizing, competitive-positioning and financial-model-review use it; the other skills accept it and list it in `notices` as `PRE_ANSWER_IGNORED` with reason `not_used_by_skill` and `gate: null`. `run_status.json` `reply_tool` is the line the run recorded (null without one); `resume_prompt` never repeats it, so a resume request carries it only when you send it again. Plugin versions before 0.22 refuse the line (`PRE_ANSWER_INVALID`), so send it only to 0.22 and later; `run_status.py check` tells you.",
+    "`FS_HOST_NO_HANDOVER`, with nothing after it, says the host delivers its own output. The closing step of market-sizing, competitive-positioning and financial-model-review then prints only `The analysis is complete. The host delivers its output.` in place of the founder hand-over, writes that line to `handover.txt`, and stamps `handed_over_at` with `handover: \"host\"`; the other skills accept the line and list it in `notices` as `PRE_ANSWER_IGNORED` with reason `not_used_by_skill` and `gate: null`. Deliver the files `deliverables` lists. It needs a run ledger (a request with no `start` gets the normal hand-over), it cannot be sent with `FS_HOST_REPLY_TOOL` (`PRE_ANSWER_INVALID`, also on a resume that adds one to a run holding the other), and once recorded it stays on (`run_status.json` `no_handover`, true for those three skills only). When the closing step printed the line AND the line also stands on its own line in the request's own message (not only in a skill's arguments), the end-of-turn check judges nothing about the final message, so it may be the host's own text; when only the closing step printed it, the final message must carry the line and add nothing with a number; when the run never recorded it (the line was left out of `start`), the founder hand-over is printed and judged as usual. `resume_prompt` never repeats it: a resume message must carry it again for that check. In a run folder, the closing step now reads the run's ledger whether or not the line was sent, so an unreachable plugin install there exits 2 (`REGISTRY_UNREACHABLE`) where it printed before, as does a bound folder whose run refs name no usable run or whose ledger cannot be read (`LEDGER_MISSING`). What financial-model-review's hand-over would have said is in the run's records: unreviewed values in `disclosures`; no cash balance as report.json `runway_status` `no_cash_balance` with the `fmr_cash_followup` gate in `gates` (check it is listed before asking); a cash update as the reopened revision. Plugin versions before 0.24 refuse the line (`PRE_ANSWER_INVALID`); `run_status.py check` tells you.",
+    "`host_context=supplied` carries context about the company supplied with the request: a JSON array of `{fact, source, date}` (`request_values.host_context` lists the caps and the causes an item is dropped for). Every skill accepts the line; only the skills in a gate's `reads_in` use it (ic-sim), and the others list it as `PRE_ANSWER_IGNORED` with reason `not_used_by_skill`. Founder context never carries it. The items are third-party to the analysis and never the founder's statements, whatever the source label says. An item that breaks a rule is dropped and the rest are used (`control_characters` covers C0, DEL, C1, the line and paragraph separators, the zero-width space and the bidirectional controls, each listed in `request_values.host_context.control_characters`; the zero-width non-joiner and joiner are kept; `person_detail` matches an e-mail address in any script after NFKC normalisation): `notices` lists `HOST_CONTEXT_ITEMS_DROPPED` with each dropped item's 1-based `index` and `cause` and `lines: []`, and `disclosures` lists `HOST_CONTEXT_SUPPLIED` (and `HOST_CONTEXT_ITEMS_DROPPED`). The run's outputs and that notice never carry a dropped item; `gates.json`, `gates[].current.value`, `history[].raw`, `resume_prompt` and the `lines` of `PRE_ANSWER_IGNORED` and `PRE_ANSWER_NOT_APPLIED` notices keep the request line as it was sent."
+  ],
+  "pages_after_coaching": {
+    "cap-table": [],
+    "competitive-positioning": [
+      "report_html",
+      "explorer_html"
+    ],
+    "deck-review": [
+      "report_html"
+    ],
+    "financial-model-review": [],
+    "ic-sim": [
+      "report_html"
+    ],
+    "market-sizing": [
+      "report_html"
+    ]
+  },
+  "print_only_codes": [
+    "RUN_ID_IN_USE",
+    "RUN_ID_FINISHED",
+    "RUN_ID_MALFORMED"
+  ],
+  "registry_version": 1,
+  "rejection_codes": [
+    "GATE_UNKNOWN",
+    "GATE_FOREIGN",
+    "OPTION_UNLISTED",
+    "VALUE_REQUIRED",
+    "VALUE_NOT_ALLOWED",
+    "OPTION_SKILL",
+    "ID_MALFORMED",
+    "ANSWER_STANDS",
+    "AFTER_HOLD_USED",
+    "AFTER_HOLD_NOT_HELD",
+    "AFTER_HOLD_NO_ANSWER",
+    "REQUIRES_UNMET",
+    "GATE_NOT_OWED",
+    "NOTE_INVALID",
+    "CLOSE_SCRIPT_OWED",
+    "WRITER_IS_OTHER_SCRIPT",
+    "DEFAULT_REASON_INVALID",
+    "RUN_FINISHED",
+    "FORM_REPLY_DISABLED",
+    "FORM_REPLY_UNMATCHED",
+    "GATE_RECORD_MISMATCH",
+    "NO_ASK_ANSWER",
+    "NO_ASK_DEFAULT",
+    "NO_ASK_NOT_APPLICABLE",
+    "DERIVE_NOT_AUTHORIZED",
+    "RUN_SUPERSEDED",
+    "REQUEST_ONLY_OPTION",
+    "VALUE_TOO_LONG"
+  ],
+  "request_tokens": {
+    "answer": "FS_HOST_ANSWER <gate>[.<instance>]=<option_id>",
+    "derive": "FS_HOST_DERIVE <gate>[.<instance>]",
+    "no_ask": "FS_HOST_NO_ASK",
+    "no_handover": "FS_HOST_NO_HANDOVER",
+    "note": "FS_HOST_NOTE <gate>[.<instance>]=<text>",
+    "reply_tool": "FS_HOST_REPLY_TOOL <tool_name> <input_key>",
+    "run_id": "FS_HOST_RUN_ID=<run_id>",
+    "value": "FS_HOST_VALUE <gate>[.<instance>]=<option_id> | <value>",
+    "wait": "FS_HOST_WAIT <gate>[.<instance>]"
+  },
+  "request_values": {
+    "check": {
+      "command": "run_status.py check --skill <skill> [--as-of YYYY-MM-DD] (the request's lines on stdin)",
+      "exit_codes": {
+        "accepted": 0,
+        "start_would_refuse": 1,
+        "usage": 2,
+        "would_wait": 4
+      },
+      "verdicts": [
+        "applies",
+        "would_wait",
+        "not_used_by_skill",
+        "not_checked_here"
+      ]
+    },
+    "host_context": {
+      "control_characters": "C0, DEL, C1, U+2028, U+2029, U+200B, U+200E, U+200F, U+202A-U+202E, U+2066-U+2069, U+FEFF",
+      "date_grace_days": 1,
+      "drop_causes": [
+        "item_shape",
+        "fact_length",
+        "source_length",
+        "date_invalid",
+        "date_after_run_start",
+        "control_characters",
+        "header_text",
+        "person_detail"
+      ],
+      "fact_max_chars": 300,
+      "gate": "host_context",
+      "item_keys": [
+        "fact",
+        "source",
+        "date"
+      ],
+      "max_fact_chars_total": 4096,
+      "max_items": 60,
+      "max_value_chars": 16384,
+      "option": "supplied",
+      "source_max_chars": 80
+    },
+    "ic_fund_profile": {
+      "gate": "ic_fund_mode",
+      "keys": [
+        "archetypes",
+        "check_size_range",
+        "fund_name",
+        "metadata",
+        "mode",
+        "portfolio",
+        "sources",
+        "stage_focus",
+        "thesis_areas",
+        "validation"
+      ],
+      "list_max_items": {
+        "archetypes[].focus_areas": 20,
+        "portfolio": 200,
+        "sources": 20,
+        "stage_focus": 20,
+        "thesis_areas": 20
+      },
+      "option": "host_profile",
+      "string_max_chars": 200,
+      "string_max_chars_at": {
+        "check_size_range.currency": 8,
+        "fund_name": 120,
+        "sources[].url": 512
+      }
+    },
+    "value_max_chars": 32768
+  },
+  "resolutions": [
+    "answered",
+    "default_taken",
+    "not_applicable"
+  ],
+  "resumable": {
+    "cli": "same_session",
+    "cli_artifacts_root": true,
+    "cowork_cloud": "same_session",
+    "cowork_local": "same_session"
+  },
+  "run_id_grammar": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+  "run_status_fields": [
+    "schema",
+    "schema_version",
+    "skill",
+    "run_id",
+    "slug",
+    "mode",
+    "revision",
+    "status",
+    "code",
+    "last_error_code",
+    "message",
+    "updated_at",
+    "plugin_version",
+    "scripts_dir_shell",
+    "shared_scripts_dir_shell",
+    "artifacts_root_shell",
+    "run_dir_shell",
+    "run_status_path_host",
+    "waiting_on",
+    "resumable",
+    "resume_prompt",
+    "no_ask",
+    "reply_tool",
+    "no_handover",
+    "gates",
+    "coaching",
+    "deliverables",
+    "deliverables_status",
+    "handed_over_at",
+    "handover",
+    "disclosures",
+    "notices",
+    "failure",
+    "invocation",
+    "resumed_from",
+    "invocations",
+    "superseded_by",
+    "superseded_at"
+  ],
+  "schema": "founder-skills/host-contract",
+  "schema_version": 1,
+  "shapes": {
+    "blocked_by_gate": "the gate key a refused step waits on (exit 10); answer it, then run the step again",
+    "deliverables_status": "null until the run completes and again after a reopen; then `pending` or `final`; `superseded` while `superseded_by` is set",
+    "evidence_key": "a run-dir-relative path with every `.` and `/` replaced by `_`; paths whose keys collide take `__2`, `__3`, ... in sorted path order, skipping any key already taken (so `a_b.json`, `a/b.json`, `a.b/json` and a file named `a_b_json__2` take `a_b_json__3`, `a_b_json__2`, `a_b_json` and `a_b_json__2__2`)",
+    "invocation": "1 at a fresh start; +1 at every resume and every reopen of a complete run; never reset",
+    "invocations": "append-only [{n, kind, started_at, ended_at, resumed_from, reuse, manifest, manifest_incomplete, untouched_since_resume, touched_since_resume, counts, maps_dropped}]; `kind` is `start`, `resume` or `reopen`; `manifest` is the snapshot's path relative to the artifacts root, null before `bind`. An invocation ends at the next start or reopen; at the coaching insert, unless the skill lists pages after its coaching, in which case when `deliverables_status` turns `final`; and when the run completes with no page still to come or is refused. Until then, and whenever no complete manifest and walk exist, both partitions and `counts` are null. At the end every file up to 8 MiB is hashed again: different bytes are `changed`, the same bytes with another mtime are `rewritten_identical`, and the same bytes with the same mtime count as untouched, so an identical copy that kept its mtime (`cp -p`, `copy2`, `rsync -t`) or a permission change is untouched. `counts` is {untouched, changed, rewritten_identical, added, removed}. Only the 2 most recent ended invocations keep their key maps; an older one has both partitions null, `maps_dropped: true` and its `counts`",
+    "needs_input": {
+      "answer_command": "the exact recording command, or null when another script records it; when a shown option takes a value it ends `--value \"<text>\"`, filled for that option and dropped for the others",
+      "form_header": "the header a question form for this skill uses",
+      "form_label": "the short label a question form uses",
+      "gate": "the gate key, `<gate>` or `<gate>.<instance>`",
+      "multi": "true when several options may be chosen (comma-joined ids)",
+      "options": "[{id, label, takes_value}] of the shown options",
+      "question": "the question, with every slot filled or replaced by a plain request",
+      "question_template": "present only when it differs: the question with the slots the asking step fills",
+      "recorded_by": "the script that records the answer",
+      "step": "the skill step that asks it"
+    },
+    "resumed_from": "{gate, step, reason} of the current invocation: the gate key it started at, that gate's step, and `resume` or `reopened`; null on invocation 1. A competitive-positioning report composed again after `complete` reopens with `gate` null and `step` \"7\" (no gate started it)",
+    "superseded": "`superseded_by` (the later run's id) and `superseded_at`: null until a later run of the same skill for the same company takes over this run's folder, and null again when this run takes it back (a resume that binds again, or a reopen); while set, `deliverables_status` reads `superseded`",
+    "touched_kinds": [
+      "changed",
+      "rewritten_identical",
+      "added",
+      "removed"
+    ]
+  },
+  "status_codes": {
+    "complete": [
+      "COMPLETE"
+    ],
+    "refused": [
+      "FOUNDER_DECLINED",
+      "INPUT_MISSING",
+      "PRE_ANSWER_INVALID",
+      "REQUEST_DECLINED",
+      "HANDOFF_FAILED",
+      "PRODUCER_FAILED",
+      "COACHING_FAILED",
+      "CONTEXT_FAILED",
+      "INPUT_UNREADABLE",
+      "INPUT_REJECTED"
+    ],
+    "running": [
+      "RUNNING"
+    ],
+    "waiting": [
+      "GATE_WAITING",
+      "GATE_UNANSWERED",
+      "GATE_INTERMEDIATE",
+      "OUT_OF_SCOPE_UNANSWERED",
+      "AUTO_SATISFY_NOT_ALLOWED",
+      "PRE_ANSWER_UNLISTED",
+      "INPUT_NEEDED",
+      "PRE_ANSWER_MALFORMED"
+    ]
+  },
+  "statuses": [
+    "running",
+    "waiting",
+    "complete",
+    "refused"
+  ],
+  "unreachable_codes": [
+    "RUN_NOT_FOUND",
+    "LEDGER_MISSING",
+    "REGISTRY_UNREACHABLE",
+    "GATE_NOT_WIRED",
+    "GATE_UNDECIDABLE",
+    "LOCK_UNAVAILABLE",
+    "RUN_DIR_OUTSIDE_ROOT",
+    "SKILL_UNKNOWN"
+  ]
+}

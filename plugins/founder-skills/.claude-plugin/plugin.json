@@ -1,0 +1,67 @@
+{
+  "name": "founder-skills",
+  "version": "0.29.0",
+  "description": "Skills for startup founders by lool ventures",
+  "author": {
+    "name": "lool ventures",
+    "url": "https://lool.vc"
+  },
+  "homepage": "https://github.com/lool-ventures/founder-skills",
+  "repository": "https://github.com/lool-ventures/founder-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "startup",
+    "fundraising",
+    "founders",
+    "venture-capital",
+    "pitch-deck",
+    "market-sizing",
+    "financial-model",
+    "investment-committee",
+    "competitive-positioning",
+    "cap-table",
+    "safe",
+    "convertible-note",
+    "dilution",
+    "delaware-flip"
+  ],
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/session-setup.sh\"",
+            "timeout": 30,
+            "statusMessage": "Setting up founder-skills..."
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Agent|Task|AskUserQuestion|mcp__workspace__bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/pretooluse-dispatch.sh\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/stop-handover-check.sh\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
