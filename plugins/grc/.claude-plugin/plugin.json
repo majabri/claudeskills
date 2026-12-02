@@ -1,0 +1,10 @@
+{
+  "name": "grc",
+  "displayName": "GRC",
+  "description": "Governance, risk and compliance across the three lines of defense: an umbrella router plus cybersecurity, privacy, framework compliance and audit (SOC 2, ISO 27001, NIST), and enterprise risk.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Amir Jabri",
+    "url": "https://github.com/majabri"
+  }
+}

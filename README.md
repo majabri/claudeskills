@@ -2,7 +2,7 @@
 
 Amir Jabri's Claude skills, kept in one place so they can be edited once and picked up everywhere.
 
-**146 skills in 17 installable plugins.** One folder per skill — edit `SKILL.md`, commit, push, and every machine that has the marketplace picks it up on the next update.
+**151 skills in 18 installable plugins.** One folder per skill — edit `SKILL.md`, commit, push, and every machine that has the marketplace picks it up on the next update.
 
 ## Install
 
@@ -332,3 +332,15 @@ Day trading with Claude. Vendored from [Jakeschincariol/day-trader-skill](https:
 | `trader-alerts` | `day-trader:trader-alerts` | Ring on a price, the stop, the target or the opening bell. |
 | `trader-analyst` | `day-trader:trader-analyst` | Read earnings from SEC EDGAR and sum up what changed. |
 | `trader-pelosi` | `day-trader:trader-pelosi` | Read Congress's STOCK Act trade disclosures as they post. |
+
+### `grc` — 5 skills — v1.0.0
+
+Governance, risk and compliance built on the Three Lines model. `grc` is the entry point and routes to the four domain skills.
+
+| skill | invoked as | description |
+|---|---|---|
+| `grc` | `grc:grc` | Use this skill as the entry point for any cybersecurity, privacy, compliance, or risk management work — whether running the SOC, responding to a data breach, wr… |
+| `grc-cyber` | `grc:grc-cyber` | Use this skill for technical and operational cybersecurity work across all three lines of defense — building, operating, and assuring security controls. Covers… |
+| `grc-privacy` | `grc:grc-privacy` | Use this skill for privacy and data protection work across all three lines of defense — building, operating, and assuring privacy programs. Covers GDPR, CCPA/CP… |
+| `grc-compliance` | `grc:grc-compliance` | Use this skill for framework compliance and audit work across all three lines of defense. Holds playbooks for SOC 2 (Type 1 and Type 2), ISO 27001:2022, and NIS… |
+| `grc-risk` | `grc:grc-risk` | Use this skill for enterprise and operational risk management work across all three lines of defense. Covers risk assessment methodologies (qualitative scoring,… |
