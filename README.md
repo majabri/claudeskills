@@ -2,7 +2,7 @@
 
 Amir Jabri's Claude skills, kept in one place so they can be edited once and picked up everywhere.
 
-**135 skills in 16 installable plugins.** One folder per skill — edit `SKILL.md`, commit, push, and every machine that has the marketplace picks it up on the next update.
+**146 skills in 17 installable plugins.** One folder per skill — edit `SKILL.md`, commit, push, and every machine that has the marketplace picks it up on the next update.
 
 ## Install
 
@@ -314,3 +314,21 @@ Marketing, copywriting and product skills for founders. Vendored from [ognjengt/
 | `strategic-planning` | `founder-marketing:strategic-planning` | Analyzes the founder's business context to deliver the 3 highest-impact next moves for growth (marketing or sales). Asks up to 10 diagnostic questions when need… |
 | `viral-hook-creator` | `founder-marketing:viral-hook-creator` | Creates viral social media hooks using proven psychological patterns and trigger words. Use when user needs attention-grabbing openings for posts, threads, vide… |
 | `x-writer` | `founder-marketing:x-writer` | Creates viral X (Twitter) posts using proven formats, post templates, and creator voice matching. Use when user needs engaging, high-performing posts for X/Twit… |
+
+### `day-trader` — 11 skills — v2.0.0
+
+Day trading with Claude. Vendored from [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) (MIT, upstream commit `3d0f4ef`, 315/315 upstream tests passed before vendoring). Standard-library Python, free public data (Yahoo, Nasdaq Trader, SEC EDGAR, House Clerk). Nothing places an order without your typed yes; paper trading is the default. SEC tools need `SEC_USER_AGENT` ("Your Name you@example.com"). Not financial advice.
+
+| skill | invoked as | description |
+|---|---|---|
+| `trader-scanner` | `day-trader:trader-scanner` | Scan thousands of charts for setups: opening-range breakouts, flags, oversold bounces. |
+| `trader-news` | `day-trader:trader-news` | Breaking news, 8-Ks and the move on every stock you watch. |
+| `trader-entry` | `day-trader:trader-entry` | Watch a setup bar by bar and call the moment to get in. |
+| `trader-exit` | `day-trader:trader-exit` | Set the stop and target before you enter. |
+| `trader-timemachine` | `day-trader:trader-timemachine` | Replay the rest of the session 10,000 times plus every past time the setup fired. |
+| `trader-risk` | `day-trader:trader-risk` | Check every order against your limits; PASS or BLOCK. |
+| `trader-budget` | `day-trader:trader-budget` | Size the position to your budget and max loss; writes one bracket order. |
+| `trader-broker` | `day-trader:trader-broker` | Send approved orders to your broker; paper by default, never without your yes. |
+| `trader-alerts` | `day-trader:trader-alerts` | Ring on a price, the stop, the target or the opening bell. |
+| `trader-analyst` | `day-trader:trader-analyst` | Read earnings from SEC EDGAR and sum up what changed. |
+| `trader-pelosi` | `day-trader:trader-pelosi` | Read Congress's STOCK Act trade disclosures as they post. |

@@ -55,3 +55,7 @@ plugins/founder-marketing
   Source: https://github.com/ognjengt/founder-skills (commit a45931c), the skills/
   directory, published here under the plugin name founder-marketing.
   MIT License, Ognjen Gatalo. Full text: plugins/founder-marketing/LICENSE
+
+plugins/day-trader
+  Source: https://github.com/Jakeschincariol/day-trader-skill (commit 3d0f4ef)
+  MIT License, Jake Schincariol. Full text: plugins/day-trader/LICENSE

@@ -279,6 +279,26 @@
         "viral-hook-creator",
         "x-writer"
       ]
+    },
+    {
+      "name": "day-trader",
+      "source": "./plugins/day-trader",
+      "version": "2.0.0",
+      "description": "Day trading pack (third-party, Jake Schincariol, MIT, upstream commit 3d0f4ef): chart scanner, news monitor, entry timer, exit planner, Time Machine replays, risk and budget managers, order executor (paper by default, never without your yes), price alerts, earnings analyst, Pelosi tracker.",
+      "category": "skills",
+      "tags": [
+        "trader-scanner",
+        "trader-news",
+        "trader-entry",
+        "trader-exit",
+        "trader-timemachine",
+        "trader-risk",
+        "trader-budget",
+        "trader-broker",
+        "trader-alerts",
+        "trader-analyst",
+        "trader-pelosi"
+      ]
     }
   ]
 }

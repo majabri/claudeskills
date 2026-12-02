@@ -1,0 +1,11 @@
+{
+  "name": "day-trader",
+  "displayName": "Day Trader",
+  "description": "Eleven day-trading skills: chart scanner, news monitor, entry timer, exit planner, Time Machine replays, risk and budget managers, order executor (paper by default, never without your yes), price alerts, earnings analyst and Pelosi tracker.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Jake Schincariol (vendored by Amir Jabri)",
+    "url": "https://github.com/Jakeschincariol/day-trader-skill"
+  },
+  "license": "MIT"
+}
