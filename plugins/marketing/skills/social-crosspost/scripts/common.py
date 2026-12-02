@@ -21,10 +21,25 @@ except ImportError:  # pragma: no cover
 SKILL_DIR = Path(__file__).resolve().parent.parent
 
 
+LOCAL_DATA_DIR = Path.home() / ".config" / "social-crosspost"  # private, outside synced folders
+
+
+def find_data_dir() -> Path:
+    """Where keys, sign-ins and run state live, in order:
+    1. CROSSPOST_DATA_DIR (set by the cloud workflow, or by Claude's device shell);
+    2. ~/.config/social-crosspost if it exists (private folder on the computer, not synced);
+    3. <skill>/.data (git-ignored; only for first-time setup without the private folder).
+    """
+    env = os.environ.get("CROSSPOST_DATA_DIR")
+    if env:
+        return Path(env).expanduser()
+    if LOCAL_DATA_DIR.is_dir():
+        return LOCAL_DATA_DIR
+    return SKILL_DIR / ".data"
+
+
 def data_dir() -> Path:
-    """CROSSPOST_DATA_DIR (set by the cloud workflow), else <skill>/.data (git-ignored)."""
-    default = SKILL_DIR / ".data"
-    d = Path(os.environ.get("CROSSPOST_DATA_DIR", default)).expanduser()
+    d = find_data_dir()
     d.mkdir(parents=True, exist_ok=True)
     return d
 
@@ -204,3 +219,7 @@ def truncate(text: str, limit: int) -> str:
 
 def log(msg: str) -> None:
     print(msg, file=sys.stderr, flush=True)
+
+
+if __name__ == "__main__":  # `python3 scripts/common.py` prints the data folder
+    print(find_data_dir())

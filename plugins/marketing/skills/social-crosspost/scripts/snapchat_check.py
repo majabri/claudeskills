@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Has Snap switched on posting for our app yet?
 
-Refreshes the Snapchat sign-in (saved in .data/tokens.json), reads the Public Profile,
+Refreshes the Snapchat sign-in (saved in tokens.json in the data folder), reads the Public Profile,
 and asks Snap for an upload slot (an empty media container that expires on its own;
 nothing is posted). Prints JSON: {"signed_in", "profile", "posting_allowed", "detail"}.
 Standard library only.
@@ -17,7 +17,9 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent.parent / ".data"
+from common import find_data_dir
+
+DATA = find_data_dir()
 ORG = "b26e0b36-be0f-49e0-b171-bc1f3eef715b"
 API = "https://businessapi.snapchat.com/v1/"
 
