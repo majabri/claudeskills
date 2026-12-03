@@ -58,7 +58,7 @@ Don't retry.
 | --- | --- |
 | Sales pitch, product link, "DM me", spam, ad | replying gives it reach |
 | Recruiter, job offer, "are you open to" | his job search is private |
-| Asks about City National Bank, RBC or Exactuals: incidents, audits, vendors, budgets, regulators' feedback | off limits |
+| Mentions City National Bank, RBC or Exactuals in any way, even praise | his employers are off limits |
 | Asks for legal, regulatory or investment advice for their own firm | not advice he gives in public |
 | Hostile, personal, political or bad faith | Amir decides those himself |
 | A factual challenge you can't settle from the post, the article or its cited sources | no new facts under his name |
@@ -103,26 +103,35 @@ can't read it, these are the essentials:
 Before posting, check each substantive reply (not the short thank-yous) with
 the humanizer if the plugin is available:
 `python3 <plugin>/skills/li-human/detect.py -` with the reply on stdin. Fix
-anything it flags.
+what it flags in the wording (stock phrases, typography, voice). Ignore any
+check that says "too short to judge": replies are capped at three sentences,
+so that check can't pass and isn't a reason to make a reply longer.
 
 ## The run
 
 1. Load the `built-in-browser` skill and open the built-in browser. If it
    can't be reached (Amir's computer is asleep or the desktop app is closed),
    post nothing and report that the run was skipped.
-2. Open `https://www.linkedin.com/in/amirjabri/recent-activity/shares/` and
+2. Confirm who is signed in before anything else. Open
+   `https://www.linkedin.com/in/me/` and check that it lands on
+   `linkedin.com/in/amirjabri`. If it lands anywhere else, or on a sign-in
+   page, post nothing and report it. Do this check again right before the
+   first reply, and stop if the answer changes.
+3. Open `https://www.linkedin.com/in/amirjabri/recent-activity/shares/` and
    `https://www.linkedin.com/in/amirjabri/recent-activity/articles/`. List
    every post and article from the last 30 days that shows at least one
    comment. Reposts of other people's content are out of scope.
-3. For each one, open it, sort comments by "Most recent", expand "See previous
+4. For each one, open it, sort comments by "Most recent", expand "See previous
    replies" and "Load more comments", and read every thread.
-4. For each comment, decide in this order: is it on Amir's own content
+5. For each comment, decide in this order: is it on Amir's own content
    (scope), has Amir already replied in this thread (skip), is it in the skip
    table (report it), and otherwise which reply it gets.
-5. Post the replies one at a time: click Reply on that comment, type the
-   reply, submit, and confirm it appears under the right comment with Amir's
+6. Post the replies one at a time: click Reply on that comment, type the
+   reply, and check the reply box shows Amir's own photo and name, not a
+   company page he manages ("Comment as" must be Amir Jabri). Then submit,
+   and confirm it appears under the right comment with Amir's
    name. If it didn't appear, don't retry. Report it.
-6. Keep count. Stop at 15, or at once on any stop condition.
+7. Keep count. Stop at 15, or at once on any stop condition.
 
 ## The report
 
