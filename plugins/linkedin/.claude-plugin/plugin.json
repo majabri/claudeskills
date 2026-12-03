@@ -1,8 +1,8 @@
 {
   "name": "linkedin",
   "displayName": "LinkedIn",
-  "description": "Eleven skills that run a LinkedIn account: posts, comments, replies, profile score, weekly plan, DMs, inbox triage, carousels, repurposing, audits, and a humanizer. Drafts only; nothing is posted without you.",
-  "version": "1.0.0",
+  "description": "Twelve skills that run a LinkedIn account: posts, comments, replies, a daily auto-reply on your own posts, profile score, weekly plan, DMs, inbox triage, carousels, repurposing, audits, and a humanizer. Everything drafts except li-autoreply, which posts replies on your own posts and articles only, within hard limits.",
+  "version": "1.1.0",
   "author": {
     "name": "Jake Schincariol (vendored by Amir Jabri)",
     "url": "https://github.com/Jakeschincariol/linkedin-agent-skill"

@@ -182,10 +182,11 @@
     {
       "name": "linkedin",
       "source": "./plugins/linkedin",
-      "description": "Run a LinkedIn account with Claude: posts, comments, replies, profile scoring, weekly plan, DMs, inbox triage, carousels, repurposing, audits, and a humanizer. Vendored from Jakeschincariol/linkedin-agent-skill (MIT).",
+      "description": "Run a LinkedIn account with Claude: posts, comments, replies, a daily auto-reply on your own posts, profile scoring, weekly plan, DMs, inbox triage, carousels, repurposing, audits, and a humanizer. Vendored from Jakeschincariol/linkedin-agent-skill (MIT).",
       "category": "skills",
       "tags": [
         "li-audit",
+        "li-autoreply",
         "li-carousel",
         "li-comment",
         "li-dm",
@@ -194,8 +195,8 @@
         "li-plan",
         "li-post",
         "li-profile",
-        "li-repurpose",
-        "li-reply"
+        "li-reply",
+        "li-repurpose"
       ]
     },
     {
