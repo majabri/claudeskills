@@ -149,12 +149,26 @@
     "18415103080088020": {
       "permalink": "https://www.instagram.com/reel/Dfp1TrSpMCK/",
       "timestamp": "2026-11-12T19:43:02+0000",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "id": "OoIfINVrSX0",
+          "url": "https://youtu.be/OoIfINVrSX0",
+          "privacy": "public",
+          "at": "2026-12-03T16:41:18+00:00"
+        }
+      }
     },
     "18119604142816563": {
       "permalink": "https://www.instagram.com/reel/DfpE0LozmDj/",
       "timestamp": "2026-11-12T12:39:08+0000",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "id": "LOvm63UxYXI",
+          "url": "https://youtu.be/LOvm63UxYXI",
+          "privacy": "public",
+          "at": "2026-12-03T16:41:15+00:00"
+        }
+      }
     },
     "18169876756482657": {
       "permalink": "https://www.instagram.com/reel/Dfny3_guzyz/",
@@ -2321,6 +2335,10 @@
       "at": "2026-11-27T22:33:21+00:00",
       "reason": "PAUSED: TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.",
       "paused": true
+    },
+    "youtube": {
+      "at": "2026-12-03T16:41:19+00:00",
+      "reason": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
     }
   },
   "compilations": {
