@@ -5,7 +5,8 @@ description: >-
   every comment, sorted by which ones are worth answering. Use when the user
   pastes the comments on their post, says "reply to these", "handle my
   comments", "someone said X on my post", or is dealing with a critic or a
-  lead in the comments.
+  lead in the comments. For the daily run that posts replies on Amir's own
+  posts and articles by itself, use li-autoreply.
 ---
 
 # li-reply
@@ -75,4 +76,5 @@ Skipped: an agency pitch. Replying gives it reach.
 ```
 
 Then the gate: **nothing is posted until the user says yes.** They paste the
-replies themselves.
+replies themselves. The one exception is `li-autoreply`, the daily run Amir
+set up to post replies on his own posts and articles within fixed limits.
