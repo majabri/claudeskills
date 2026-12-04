@@ -114,7 +114,14 @@
     "18081771317448946": {
       "permalink": "https://www.instagram.com/reel/Dfu-s-zvBCv/",
       "timestamp": "2026-11-14T19:41:14+0000",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "id": "xyexvGbzV54",
+          "url": "https://youtu.be/xyexvGbzV54",
+          "privacy": "public",
+          "at": "2026-12-04T19:33:28+00:00"
+        }
+      }
     },
     "18121196917770850": {
       "permalink": "https://www.instagram.com/reel/DfuOh8NzVUK/",
@@ -2377,6 +2384,10 @@
       "at": "2026-11-27T22:33:21+00:00",
       "reason": "PAUSED: TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.",
       "paused": true
+    },
+    "youtube": {
+      "at": "2026-12-04T19:33:29+00:00",
+      "reason": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
     }
   },
   "compilations": {
