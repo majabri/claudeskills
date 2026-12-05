@@ -2386,7 +2386,7 @@
       "paused": true
     },
     "youtube": {
-      "at": "2026-12-04T19:33:29+00:00",
+      "at": "2026-12-05T07:33:52+00:00",
       "reason": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
     }
   },
