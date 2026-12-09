@@ -759,6 +759,12 @@
           "url": "https://youtu.be/9lLRVwjh-uM",
           "privacy": "public",
           "at": "2026-11-19T05:34:25+00:00"
+        },
+        "youtube": {
+          "id": "yKCGTCcTnLE",
+          "url": "https://youtu.be/yKCGTCcTnLE",
+          "privacy": "public",
+          "at": "2026-12-09T01:34:22+00:00"
         }
       },
       "tiktok_reset_2026_11_23": {
@@ -2476,6 +2482,30 @@
           "at": "2026-12-08T00:45:49+00:00"
         }
       }
+    },
+    "17992462776091310": {
+      "permalink": "https://www.instagram.com/reel/Dgshv-fuyAO/",
+      "timestamp": "2026-12-08T17:21:16+0000",
+      "posts": {
+        "youtube": {
+          "id": "fy8GPb6S77A",
+          "url": "https://youtu.be/fy8GPb6S77A",
+          "privacy": "public",
+          "at": "2026-12-09T01:34:16+00:00"
+        }
+      }
+    },
+    "18116311199229401": {
+      "permalink": "https://www.instagram.com/reel/DgtN-i_BTeh/",
+      "timestamp": "2026-12-08T23:47:53+0000",
+      "posts": {
+        "youtube": {
+          "id": "aCSWF2h60Mk",
+          "url": "https://youtu.be/aCSWF2h60Mk",
+          "privacy": "public",
+          "at": "2026-12-09T01:34:19+00:00"
+        }
+      }
     }
   },
   "backfill_since": "2026-11-17T02:18:49+00:00",
@@ -2486,7 +2516,7 @@
       "paused": true
     },
     "youtube": {
-      "at": "2026-12-08T13:33:29+00:00",
+      "at": "2026-12-09T01:34:23+00:00",
       "reason": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
     }
   },
