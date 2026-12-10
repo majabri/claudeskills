@@ -882,6 +882,12 @@
           "url": "https://youtu.be/9F1dgzeYmWU",
           "privacy": "public",
           "at": "2026-11-20T05:34:21+00:00"
+        },
+        "youtube": {
+          "id": "0_74xo2_fI4",
+          "url": "https://youtu.be/0_74xo2_fI4",
+          "privacy": "public",
+          "at": "2026-12-10T01:39:29+00:00"
         }
       },
       "tiktok_reset_2026_11_23": {
@@ -2506,6 +2512,27 @@
           "at": "2026-12-09T01:34:19+00:00"
         }
       }
+    },
+    "18117683282522995": {
+      "permalink": "https://www.instagram.com/reel/DgvGl61zy2N/",
+      "timestamp": "2026-12-09T17:21:50+0000",
+      "posts": {
+        "youtube": {
+          "id": "Vpv0p2QliIM",
+          "url": "https://youtu.be/Vpv0p2QliIM",
+          "privacy": "public",
+          "at": "2026-12-10T01:39:27+00:00"
+        }
+      }
+    },
+    "17958848517299529": {
+      "permalink": "https://www.instagram.com/reel/DgvylgVzNEM/",
+      "timestamp": "2026-12-09T23:46:07+0000",
+      "posts": {},
+      "skipped": {
+        "reason": "no_download_link",
+        "at": "2026-12-10T01:39:27+00:00"
+      }
     }
   },
   "backfill_since": "2026-11-17T02:18:49+00:00",
@@ -2514,10 +2541,6 @@
       "at": "2026-11-27T22:33:21+00:00",
       "reason": "PAUSED: TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.",
       "paused": true
-    },
-    "youtube": {
-      "at": "2026-12-09T13:36:20+00:00",
-      "reason": "YouTube upload failed: <HttpError 400 when requesting None returned \"The user has exceeded the number of videos they may upload.\". Details: \"[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]\">"
     }
   },
   "compilations": {
